@@ -1,28 +1,31 @@
 import json
 import math
+import time
 from datetime import datetime, timezone, timedelta
 import numpy as np
 import pandas as pd
 import yfinance as yf
 
 # =========================================================
-# 1. 종목 유니버스 설정 (나중에 여기서 편하게 종목 추가/삭제 가능!)
+# 1. 미국 시장 유니버스 (12개 섹터 ETF + 75개 핵심 주도주)
 # =========================================================
 US_SECTORS = [
     {"ticker": "SMH", "name": "AI·반도체"},
+    {"ticker": "IGV", "name": "AI소프트웨어"},
     {"ticker": "XLK", "name": "빅테크·IT"},
     {"ticker": "CIBR", "name": "사이버보안"},
-    {"ticker": "BOTZ", "name": "로보틱스·AI"},
-    {"ticker": "XLI", "name": "산업재·전력"},
-    {"ticker": "ITA", "name": "우주·방산"},
+    {"ticker": "BOTZ", "name": "로보틱스·우주"},
+    {"ticker": "XLI", "name": "전력·산업재"},
+    {"ticker": "ITA", "name": "방산"},
     {"ticker": "XLV", "name": "헬스케어"},
-    {"ticker": "XLP", "name": "필수소비재"},
-    {"ticker": "XLF", "name": "금융"},
+    {"ticker": "XLF", "name": "금융·핀테크"},
     {"ticker": "XLE", "name": "에너지"},
+    {"ticker": "XLY", "name": "소비재"},
+    {"ticker": "XLP", "name": "필수소비재"},
 ]
 
 US_STOCKS = [
-    # AI 반도체
+    # AI·반도체 (14)
     {"ticker": "NVDA", "name": "엔비디아", "sector": "AI·반도체"},
     {"ticker": "AVGO", "name": "브로드컴", "sector": "AI·반도체"},
     {"ticker": "MU", "name": "마이크론", "sector": "AI·반도체"},
@@ -33,98 +36,187 @@ US_STOCKS = [
     {"ticker": "ASML", "name": "ASML", "sector": "AI·반도체"},
     {"ticker": "LRCX", "name": "램리서치", "sector": "AI·반도체"},
     {"ticker": "AMAT", "name": "어플라이드머티리얼즈", "sector": "AI·반도체"},
-    # 빅테크·SW·보안
+    {"ticker": "KLAC", "name": "KLA", "sector": "AI·반도체"},
+    {"ticker": "ARM", "name": "ARM홀딩스", "sector": "AI·반도체"},
+    {"ticker": "QCOM", "name": "퀄컴", "sector": "AI·반도체"},
+    {"ticker": "TXN", "name": "텍사스인스트루먼트", "sector": "AI·반도체"},
+    # AI소프트웨어 (10)
+    {"ticker": "PLTR", "name": "팔란티어", "sector": "AI소프트웨어"},
+    {"ticker": "ORCL", "name": "오라클", "sector": "AI소프트웨어"},
+    {"ticker": "NOW", "name": "서비스나우", "sector": "AI소프트웨어"},
+    {"ticker": "CRM", "name": "세일즈포스", "sector": "AI소프트웨어"},
+    {"ticker": "SNOW", "name": "스노우플레이크", "sector": "AI소프트웨어"},
+    {"ticker": "APP", "name": "앱러빈", "sector": "AI소프트웨어"},
+    {"ticker": "DDOG", "name": "데이터독", "sector": "AI소프트웨어"},
+    {"ticker": "NET", "name": "클라우드플레어", "sector": "AI소프트웨어"},
+    {"ticker": "MDB", "name": "몽고DB", "sector": "AI소프트웨어"},
+    {"ticker": "ADBE", "name": "어도비", "sector": "AI소프트웨어"},
+    # 빅테크·IT (7)
     {"ticker": "META", "name": "메타", "sector": "빅테크·IT"},
     {"ticker": "MSFT", "name": "마이크로소프트", "sector": "빅테크·IT"},
     {"ticker": "GOOGL", "name": "알파벳", "sector": "빅테크·IT"},
     {"ticker": "AMZN", "name": "아마존", "sector": "빅테크·IT"},
-    {"ticker": "PLTR", "name": "팔란티어", "sector": "빅테크·IT"},
-    {"ticker": "ORCL", "name": "오라클", "sector": "빅테크·IT"},
+    {"ticker": "AAPL", "name": "애플", "sector": "빅테크·IT"},
+    {"ticker": "NFLX", "name": "넷플릭스", "sector": "빅테크·IT"},
+    {"ticker": "UBER", "name": "우버", "sector": "빅테크·IT"},
+    # 사이버보안 (5)
     {"ticker": "PANW", "name": "팔로알토네트웍스", "sector": "사이버보안"},
     {"ticker": "CRWD", "name": "크라우드스트라이크", "sector": "사이버보안"},
     {"ticker": "FTNT", "name": "포티넷", "sector": "사이버보안"},
     {"ticker": "ZS", "name": "지스케일러", "sector": "사이버보안"},
-    # 로보틱스·피지컬AI
-    {"ticker": "TSLA", "name": "테슬라", "sector": "로보틱스·AI"},
-    {"ticker": "ISRG", "name": "인튜이티브서지컬", "sector": "로보틱스·AI"},
-    {"ticker": "TER", "name": "테라다인", "sector": "로보틱스·AI"},
-    # 산업재·전력인프라·방산
-    {"ticker": "GEV", "name": "GE버노바", "sector": "산업재·전력"},
-    {"ticker": "ETN", "name": "이튼", "sector": "산업재·전력"},
-    {"ticker": "VRT", "name": "버티브홀딩스", "sector": "산업재·전력"},
-    {"ticker": "CEG", "name": "콘스텔레이션에너지", "sector": "산업재·전력"},
-    {"ticker": "VST", "name": "비스트라에너지", "sector": "산업재·전력"},
-    {"ticker": "CAT", "name": "캐터필러", "sector": "산업재·전력"},
-    {"ticker": "PWR", "name": "콴타서비스", "sector": "산업재·전력"},
-    {"ticker": "GE", "name": "GE에어로스페이스", "sector": "우주·방산"},
-    {"ticker": "RTX", "name": "RTX", "sector": "우주·방산"},
-    {"ticker": "LMT", "name": "록히드마틴", "sector": "우주·방산"},
-    # 헬스케어·바이오
+    {"ticker": "OKTA", "name": "옥타", "sector": "사이버보안"},
+    # 로보틱스·우주 (8)
+    {"ticker": "TSLA", "name": "테슬라", "sector": "로보틱스·우주"},
+    {"ticker": "ISRG", "name": "인튜이티브서지컬", "sector": "로보틱스·우주"},
+    {"ticker": "TER", "name": "테라다인", "sector": "로보틱스·우주"},
+    {"ticker": "SYK", "name": "스트라이커", "sector": "로보틱스·우주"},
+    {"ticker": "RKLB", "name": "로켓랩", "sector": "로보틱스·우주"},
+    {"ticker": "ASTS", "name": "AST스페이스모바일", "sector": "로보틱스·우주"},
+    {"ticker": "JOBY", "name": "조비에비에이션", "sector": "로보틱스·우주"},
+    {"ticker": "SYM", "name": "심보틱", "sector": "로보틱스·우주"},
+    # 전력·산업재 (11)
+    {"ticker": "GEV", "name": "GE버노바", "sector": "전력·산업재"},
+    {"ticker": "ETN", "name": "이튼", "sector": "전력·산업재"},
+    {"ticker": "VRT", "name": "버티브홀딩스", "sector": "전력·산업재"},
+    {"ticker": "CEG", "name": "콘스텔레이션에너지", "sector": "전력·산업재"},
+    {"ticker": "VST", "name": "비스트라에너지", "sector": "전력·산업재"},
+    {"ticker": "CAT", "name": "캐터필러", "sector": "전력·산업재"},
+    {"ticker": "PWR", "name": "콴타서비스", "sector": "전력·산업재"},
+    {"ticker": "EMR", "name": "에머슨일렉트릭", "sector": "전력·산업재"},
+    {"ticker": "URI", "name": "유나이티드렌탈스", "sector": "전력·산업재"},
+    {"ticker": "CCJ", "name": "카메코(원전)", "sector": "전력·산업재"},
+    {"ticker": "OKLO", "name": "오클로(SMR)", "sector": "전력·산업재"},
+    # 방산 (5)
+    {"ticker": "GE", "name": "GE에어로스페이스", "sector": "방산"},
+    {"ticker": "RTX", "name": "RTX", "sector": "방산"},
+    {"ticker": "LMT", "name": "록히드마틴", "sector": "방산"},
+    {"ticker": "NOC", "name": "노스롭그루먼", "sector": "방산"},
+    {"ticker": "AXON", "name": "액손엔터프라이즈", "sector": "방산"},
+    # 헬스케어 (8)
     {"ticker": "LLY", "name": "일라이릴리", "sector": "헬스케어"},
     {"ticker": "ABBV", "name": "애브비", "sector": "헬스케어"},
     {"ticker": "UNH", "name": "유나이티드헬스", "sector": "헬스케어"},
     {"ticker": "VRTX", "name": "버텍스파마", "sector": "헬스케어"},
     {"ticker": "TMO", "name": "써모피셔", "sector": "헬스케어"},
     {"ticker": "AMGN", "name": "암젠", "sector": "헬스케어"},
-    # 필수소비재
+    {"ticker": "NVO", "name": "노보노디스크", "sector": "헬스케어"},
+    {"ticker": "REGN", "name": "리제네론", "sector": "헬스케어"},
+    # 금융·핀테크 (4)
+    {"ticker": "JPM", "name": "JP모건", "sector": "금융·핀테크"},
+    {"ticker": "GS", "name": "골드만삭스", "sector": "금융·핀테크"},
+    {"ticker": "V", "name": "비자", "sector": "금융·핀테크"},
+    {"ticker": "HOOD", "name": "로빈후드", "sector": "금융·핀테크"},
+    # 소비재·필수소비재 (3)
     {"ticker": "WMT", "name": "월마트", "sector": "필수소비재"},
     {"ticker": "COST", "name": "코스트코", "sector": "필수소비재"},
+    {"ticker": "SPOT", "name": "스포티파이", "sector": "소비재"},
 ]
 
+# =========================================================
+# 2. 한국 시장 유니버스 (10개 섹터 ETF + 77개 핵심 주도주)
+# =========================================================
 KR_SECTORS = [
     {"ticker": "091160.KS", "name": "AI반도체"},
-    {"ticker": "445290.KS", "name": "로봇"},
-    {"ticker": "487240.KS", "name": "전력기기"},
-    {"ticker": "244580.KS", "name": "바이오"},
+    {"ticker": "445290.KS", "name": "로봇·자동차"},
+    {"ticker": "487240.KS", "name": "전력·원전"},
+    {"ticker": "244580.KS", "name": "바이오·미용"},
     {"ticker": "494670.KS", "name": "조선"},
+    {"ticker": "449450.KS", "name": "방산·우주"},
+    {"ticker": "091170.KS", "name": "금융·밸류업"},
+    {"ticker": "091180.KS", "name": "자동차ETF"},
+    {"ticker": "228790.KS", "name": "K뷰티·소비"},
+    {"ticker": "305720.KS", "name": "2차전지·ESS"},
 ]
 
 KR_STOCKS = [
-    # AI반도체
+    # AI반도체 (16)
     {"ticker": "005930.KS", "name": "삼성전자", "sector": "AI반도체"},
     {"ticker": "000660.KS", "name": "SK하이닉스", "sector": "AI반도체"},
+    {"ticker": "402340.KS", "name": "SK스퀘어", "sector": "AI반도체"},
     {"ticker": "042700.KS", "name": "한미반도체", "sector": "AI반도체"},
+    {"ticker": "009150.KS", "name": "삼성전기", "sector": "AI반도체"},
+    {"ticker": "007660.KS", "name": "이수페타시스", "sector": "AI반도체"},
     {"ticker": "036930.KQ", "name": "주성엔지니어링", "sector": "AI반도체"},
     {"ticker": "058470.KQ", "name": "리노공업", "sector": "AI반도체"},
     {"ticker": "039030.KQ", "name": "이오테크닉스", "sector": "AI반도체"},
     {"ticker": "403870.KQ", "name": "HPSP", "sector": "AI반도체"},
-    {"ticker": "007660.KS", "name": "이수페타시스", "sector": "AI반도체"},
     {"ticker": "489790.KS", "name": "한화비전", "sector": "AI반도체"},
-    # 로봇
-    {"ticker": "277810.KQ", "name": "레인보우로보틱스", "sector": "로봇"},
-    {"ticker": "108490.KQ", "name": "로보티즈", "sector": "로봇"},
-    {"ticker": "454910.KS", "name": "두산로보틱스", "sector": "로봇"},
-    {"ticker": "058610.KQ", "name": "에스피지", "sector": "로봇"},
-    {"ticker": "012330.KS", "name": "현대모비스", "sector": "로봇"},
-    {"ticker": "005380.KS", "name": "현대차", "sector": "로봇"},
-    # 전력기기·원전
-    {"ticker": "267260.KS", "name": "HD현대일렉트릭", "sector": "전력기기"},
-    {"ticker": "010120.KS", "name": "LS ELECTRIC", "sector": "전력기기"},
-    {"ticker": "103590.KS", "name": "일진전기", "sector": "전력기기"},
-    {"ticker": "298040.KS", "name": "효성중공업", "sector": "전력기기"},
-    {"ticker": "034020.KS", "name": "두산에너빌리티", "sector": "전력기기"},
-    {"ticker": "000150.KS", "name": "두산", "sector": "전력기기"},
-    # 보안·통신
-    {"ticker": "053800.KQ", "name": "안랩", "sector": "보안·통신"},
-    {"ticker": "170790.KQ", "name": "파이오링크", "sector": "보안·통신"},
-    {"ticker": "032500.KQ", "name": "케이엠더블유", "sector": "보안·통신"},
-    {"ticker": "218410.KQ", "name": "RFHIC", "sector": "보안·통신"},
-    # 바이오
-    {"ticker": "207940.KS", "name": "삼성바이오로직스", "sector": "바이오"},
-    {"ticker": "196170.KQ", "name": "알테오젠", "sector": "바이오"},
-    {"ticker": "000250.KQ", "name": "삼천당제약", "sector": "바이오"},
-    {"ticker": "310210.KQ", "name": "보로노이", "sector": "바이오"},
-    {"ticker": "347850.KQ", "name": "디앤디파마텍", "sector": "바이오"},
-    {"ticker": "141080.KQ", "name": "리가켐바이오", "sector": "바이오"},
-    {"ticker": "298380.KQ", "name": "에이비엘바이오", "sector": "바이오"},
-    {"ticker": "068270.KS", "name": "셀트리온", "sector": "바이오"},
-    # 조선·방산
+    {"ticker": "089030.KQ", "name": "테크윙", "sector": "AI반도체"},
+    {"ticker": "095340.KQ", "name": "ISC", "sector": "AI반도체"},
+    {"ticker": "240810.KQ", "name": "원익IPS", "sector": "AI반도체"},
+    {"ticker": "031980.KQ", "name": "피에스케이홀딩스", "sector": "AI반도체"},
+    {"ticker": "353200.KS", "name": "대덕전자", "sector": "AI반도체"},
+    # 로봇·자동차 (9)
+    {"ticker": "277810.KQ", "name": "레인보우로보틱스", "sector": "로봇·자동차"},
+    {"ticker": "108490.KQ", "name": "로보티즈", "sector": "로봇·자동차"},
+    {"ticker": "454910.KS", "name": "두산로보틱스", "sector": "로봇·자동차"},
+    {"ticker": "058610.KQ", "name": "에스피지", "sector": "로봇·자동차"},
+    {"ticker": "388720.KQ", "name": "유일로보틱스", "sector": "로봇·자동차"},
+    {"ticker": "012330.KS", "name": "현대모비스", "sector": "로봇·자동차"},
+    {"ticker": "005380.KS", "name": "현대차", "sector": "로봇·자동차"},
+    {"ticker": "000270.KS", "name": "기아", "sector": "로봇·자동차"},
+    {"ticker": "307950.KS", "name": "현대오토에버", "sector": "로봇·자동차"},
+    # 전력·원전 (10)
+    {"ticker": "267260.KS", "name": "HD현대일렉트릭", "sector": "전력·원전"},
+    {"ticker": "010120.KS", "name": "LS ELECTRIC", "sector": "전력·원전"},
+    {"ticker": "103590.KS", "name": "일진전기", "sector": "전력·원전"},
+    {"ticker": "298040.KS", "name": "효성중공업", "sector": "전력·원전"},
+    {"ticker": "001440.KS", "name": "대한전선", "sector": "전력·원전"},
+    {"ticker": "034020.KS", "name": "두산에너빌리티", "sector": "전력·원전"},
+    {"ticker": "000150.KS", "name": "두산", "sector": "전력·원전"},
+    {"ticker": "052690.KS", "name": "한전기술", "sector": "전력·원전"},
+    {"ticker": "083650.KQ", "name": "비에이치아이", "sector": "전력·원전"},
+    {"ticker": "032820.KQ", "name": "우리기술", "sector": "전력·원전"},
+    # 보안·광통신·SW (9)
+    {"ticker": "053800.KQ", "name": "안랩", "sector": "보안·광통신"},
+    {"ticker": "170790.KQ", "name": "파이오링크", "sector": "보안·광통신"},
+    {"ticker": "263860.KQ", "name": "지니언스", "sector": "보안·광통신"},
+    {"ticker": "032500.KQ", "name": "케이엠더블유", "sector": "보안·광통신"},
+    {"ticker": "218410.KQ", "name": "RFHIC", "sector": "보안·광통신"},
+    {"ticker": "138080.KQ", "name": "오이솔루션", "sector": "보안·광통신"},
+    {"ticker": "010170.KQ", "name": "대한광통신", "sector": "보안·광통신"},
+    {"ticker": "018260.KS", "name": "삼성에스디에스", "sector": "보안·광통신"},
+    {"ticker": "035420.KS", "name": "NAVER", "sector": "보안·광통신"},
+    # 바이오·미용의료 (11)
+    {"ticker": "207940.KS", "name": "삼성바이오로직스", "sector": "바이오·미용"},
+    {"ticker": "196170.KQ", "name": "알테오젠", "sector": "바이오·미용"},
+    {"ticker": "000250.KQ", "name": "삼천당제약", "sector": "바이오·미용"},
+    {"ticker": "310210.KQ", "name": "보로노이", "sector": "바이오·미용"},
+    {"ticker": "347850.KQ", "name": "디앤디파마텍", "sector": "바이오·미용"},
+    {"ticker": "141080.KQ", "name": "리가켐바이오", "sector": "바이오·미용"},
+    {"ticker": "298380.KQ", "name": "에이비엘바이오", "sector": "바이오·미용"},
+    {"ticker": "068270.KS", "name": "셀트리온", "sector": "바이오·미용"},
+    {"ticker": "000100.KS", "name": "유한양행", "sector": "바이오·미용"},
+    {"ticker": "214150.KQ", "name": "클래시스", "sector": "바이오·미용"},
+    {"ticker": "214450.KQ", "name": "파마리서치", "sector": "바이오·미용"},
+    # 조선 (6)
     {"ticker": "329180.KS", "name": "HD현대중공업", "sector": "조선"},
     {"ticker": "010140.KS", "name": "삼성중공업", "sector": "조선"},
     {"ticker": "009540.KS", "name": "HD한국조선해양", "sector": "조선"},
     {"ticker": "042660.KS", "name": "한화오션", "sector": "조선"},
     {"ticker": "443060.KS", "name": "HD현대마린솔루션", "sector": "조선"},
-    {"ticker": "012450.KS", "name": "한화에어로스페이스", "sector": "조선"},
+    {"ticker": "082740.KS", "name": "한화엔진", "sector": "조선"},
+    # 방산·우주 (5)
+    {"ticker": "012450.KS", "name": "한화에어로스페이스", "sector": "방산·우주"},
+    {"ticker": "064350.KS", "name": "현대로템", "sector": "방산·우주"},
+    {"ticker": "079550.KS", "name": "LIG넥스원", "sector": "방산·우주"},
+    {"ticker": "272210.KS", "name": "한화시스템", "sector": "방산·우주"},
+    {"ticker": "047810.KS", "name": "한국항공우주", "sector": "방산·우주"},
+    # 금융·밸류업 (4)
+    {"ticker": "105560.KS", "name": "KB금융", "sector": "금융·밸류업"},
+    {"ticker": "055550.KS", "name": "신한지주", "sector": "금융·밸류업"},
+    {"ticker": "086790.KS", "name": "하나금융지주", "sector": "금융·밸류업"},
+    {"ticker": "138040.KS", "name": "메리츠금융지주", "sector": "금융·밸류업"},
+    # K뷰티·소비·엔터 (4)
+    {"ticker": "278470.KS", "name": "에이피알", "sector": "K뷰티·소비"},
+    {"ticker": "257720.KQ", "name": "실리콘투", "sector": "K뷰티·소비"},
+    {"ticker": "003230.KS", "name": "삼양식품", "sector": "K뷰티·소비"},
+    {"ticker": "352820.KS", "name": "하이브", "sector": "K뷰티·소비"},
+    # 2차전지·ESS (4)
+    {"ticker": "373220.KS", "name": "LG에너지솔루션", "sector": "2차전지·ESS"},
+    {"ticker": "006400.KS", "name": "삼성SDI", "sector": "2차전지·ESS"},
+    {"ticker": "247540.KQ", "name": "에코프로비엠", "sector": "2차전지·ESS"},
+    {"ticker": "086520.KQ", "name": "에코프로", "sector": "2차전지·ESS"},
 ]
 
 
@@ -136,33 +228,41 @@ def safe_float(val, default=0.0):
         return default
 
 
-def download_batch(tickers):
+def download_in_chunks(tickers, chunk_size=45):
+    """종목 수가 많아져도 안정적으로 수집하기 위해 분할 다운로드"""
     unique = list(dict.fromkeys(tickers))
-    raw = yf.download(
-        unique,
-        period="18mo",
-        interval="1d",
-        group_by="ticker",
-        auto_adjust=True,
-        threads=True,
-        progress=False,
-    )
     data_map = {}
-    is_multi = isinstance(raw.columns, pd.MultiIndex)
-    for t in unique:
+    for i in range(0, len(unique), chunk_size):
+        chunk = unique[i : i + chunk_size]
         try:
-            if is_multi:
-                if t not in raw.columns.get_level_values(0):
+            raw = yf.download(
+                chunk,
+                period="18mo",
+                interval="1d",
+                group_by="ticker",
+                auto_adjust=True,
+                threads=True,
+                progress=False,
+            )
+            is_multi = isinstance(raw.columns, pd.MultiIndex)
+            for t in chunk:
+                try:
+                    if is_multi:
+                        if t not in raw.columns.get_level_values(0):
+                            continue
+                        df = raw[t].copy()
+                    else:
+                        df = raw.copy()
+                    df = df[["Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"])
+                    df = df[df["Volume"].fillna(0) >= 0]
+                    if len(df) >= 65:
+                        data_map[t] = df
+                except Exception:
                     continue
-                df = raw[t].copy()
-            else:
-                df = raw.copy()
-            df = df[["Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"])
-            df = df[df["Volume"].fillna(0) >= 0]
-            if len(df) >= 60:
-                data_map[t] = df
-        except Exception:
-            continue
+        except Exception as e:
+            print(f"Chunk download warning: {e}")
+        if i + chunk_size < len(unique):
+            time.sleep(0.8)
     return data_map
 
 
@@ -176,41 +276,44 @@ def pct_return(series, days):
     return ((curr / prev) - 1.0) * 100.0
 
 
-def find_swing_low(lows):
-    """최근 45일(최근 3일 제외) 중 가장 최근의 프랙탈 저점을 탐색"""
+def find_swing_low(lows, lookback=45):
+    """최근 lookback 거래일(최근 3일 제외) 내 가장 최근의 프랙탈 바닥(Swing Low)"""
     if len(lows) < 15:
         return safe_float(lows.min())
-    window = lows.iloc[-45:-3].values if len(lows) >= 45 else lows.iloc[:-3].values
+    start_idx = max(0, len(lows) - lookback)
+    window = lows.iloc[start_idx:-3].values
     swing_lows = []
     for i in range(2, len(window) - 2):
         if window[i] <= min(window[i - 2 : i + 3]):
             swing_lows.append(float(window[i]))
     if swing_lows:
         return swing_lows[-1]
-    fallback = lows.iloc[-25:-3] if len(lows) >= 25 else lows.iloc[:-3]
-    return safe_float(fallback.min())
+    fb_start = max(0, len(lows) - min(lookback, 22))
+    return safe_float(lows.iloc[fb_start:-3].min())
 
 
-def analyze_sector(item, df, bench_1m, bench_3m):
+def analyze_sector(item, df, bench_1m, bench_3m, market):
     close = df["Close"]
-    ma50 = close.rolling(50).mean().iloc[-1]
+    ma_len = 50 if market == "US" else 20
+    ma_ref = safe_float(close.rolling(ma_len).mean().iloc[-1])
     curr = safe_float(close.iloc[-1])
     ret_1d = pct_return(close, 1)
     ret_1m = pct_return(close, 21)
     ret_3m = pct_return(close, 63)
     rs_1m = ret_1m - bench_1m
     rs_3m = ret_3m - bench_3m
-    rs_score = rs_1m * 0.4 + rs_3m * 0.6
+    # 미국은 3개월 비중↑, 한국은 빠른 순환매 반영 1개월 비중↑
+    rs_score = (rs_1m * 0.4 + rs_3m * 0.6) if market == "US" else (rs_1m * 0.6 + rs_3m * 0.4)
     return {
         "ticker": item["ticker"],
         "name": item["name"],
-        "price": round(curr, 2),
+        "price": round(curr, 2) if market == "US" else int(round(curr)),
         "ret_1d": round(ret_1d, 2),
         "ret_1m": round(ret_1m, 2),
         "ret_3m": round(ret_3m, 2),
         "rs_1m": round(rs_1m, 2),
         "rs_score": round(rs_score, 2),
-        "above_ma50": bool(curr > safe_float(ma50)),
+        "above_trend": bool(curr > ma_ref),
     }
 
 
@@ -227,9 +330,23 @@ def analyze_stock(item, df, bench_1m, bench_3m, market):
     curr_vol = safe_float(vol.iloc[-1])
     prev_vol = safe_float(vol.iloc[-2])
 
-    ma20 = safe_float(close.rolling(20).mean().iloc[-1])
-    ma50 = safe_float(close.rolling(50).mean().iloc[-1])
-    ma200 = safe_float(close.rolling(200).mean().iloc[-1]) if len(close) >= 200 else safe_float(close.rolling(120).mean().iloc[-1])
+    ma20_s = close.rolling(20).mean()
+    ma50_s = close.rolling(50).mean()
+    ma60_s = close.rolling(60).mean()
+    ma120_s = close.rolling(120).mean() if len(close) >= 120 else ma60_s
+    ma200_s = close.rolling(200).mean() if len(close) >= 200 else ma120_s
+
+    ma20 = safe_float(ma20_s.iloc[-1])
+    ma50 = safe_float(ma50_s.iloc[-1])
+    ma60 = safe_float(ma60_s.iloc[-1])
+    ma120 = safe_float(ma120_s.iloc[-1])
+    ma200 = safe_float(ma200_s.iloc[-1])
+
+    # 장기 이평선 우상향 여부 (20거래일 전 대비)
+    ma200_prev = safe_float(ma200_s.iloc[-21]) if len(ma200_s) > 21 else ma200
+    ma60_prev = safe_float(ma60_s.iloc[-11]) if len(ma60_s) > 11 else ma60
+    ma200_rising = bool(ma200 >= ma200_prev * 0.998)
+    ma60_rising = bool(ma60 >= ma60_prev * 0.998)
 
     ret_1d = pct_return(close, 1)
     ret_1m = pct_return(close, 21)
@@ -239,24 +356,63 @@ def analyze_stock(item, df, bench_1m, bench_3m, market):
 
     high_20d = safe_float(high.iloc[-20:].max())
     dd_20d = ((curr / high_20d) - 1.0) * 100.0 if high_20d > 0 else 0.0
-    swing_low = find_swing_low(low)
-    stop_dist_pct = ((curr - swing_low) / curr) * 100.0 if curr > 0 else 0.0
 
-    # 거래량 지표 (당일 반등 거래량 급증이 '조정 중 거래량 감소' 판정을 덮지 않도록 직전 구간 기준)
+    # 직전 거래량 수축 계산 (오늘 반등 거래량 제외)
     vol_20d = safe_float(vol.iloc[-21:-1].mean())
     vol_prev5d = safe_float(vol.iloc[-6:-1].mean())
     vol_ratio = (curr_vol / vol_prev5d) if vol_prev5d > 0 else 1.0
 
-    # 5대 핵심 체크리스트 판정
-    c1_trend = bool(curr > ma50 and ma50 > ma200)
-    c2_rs = bool(ret_1m > bench_1m)
-    c3_vol_dry = bool(vol_20d > 0 and vol_prev5d < vol_20d * 0.95)
-    c4_low_hold = bool(curr > swing_low)
-    c5_rebound = bool(
-        (curr > prev_close)
-        and (curr >= curr_open)
-        and (curr_vol > max(vol_prev5d * 1.15, prev_vol * 1.05))
-    )
+    # =====================================================
+    # 시장별 맞춤 눌림목 기준 적용 (US vs KR)
+    # =====================================================
+    if market == "US":
+        # 미국: 미너비니·오닐 표준 (50·200일선 중심)
+        swing_low = find_swing_low(low, lookback=45)
+        stop_dist_pct = ((curr - swing_low) / curr) * 100.0 if curr > 0 else 0.0
+
+        c1_trend = bool(curr > ma50 and ma50 > ma200 and ma200_rising)
+        c2_rs = bool((ret_1m > bench_1m) or (ret_3m > bench_3m))
+        c3_vol_dry = bool(vol_20d > 0 and vol_prev5d < vol_20d * 0.90)
+        c4_low_hold = bool(curr > swing_low)
+        c5_rebound = bool(
+            (curr > prev_close)
+            and (curr >= curr_open)
+            and (curr_vol > max(vol_prev5d * 1.20, prev_vol * 1.05))
+        )
+
+        near_ma = (abs((curr / ma20) - 1.0) <= 0.04) or (abs((curr / ma50) - 1.0) <= 0.05)
+        in_pullback_zone = (-15.0 <= dd_20d <= -2.5) or near_ma
+
+        breakdown_reasons = []
+        if curr < ma50:
+            breakdown_reasons.append("50일선 이탈")
+        if not c4_low_hold:
+            breakdown_reasons.append("직전 저점 이탈")
+    else:
+        # 한국: 순환매·생명선 최적화 (20·60일선 중심)
+        swing_low = find_swing_low(low, lookback=25)
+        stop_dist_pct = ((curr - swing_low) / curr) * 100.0 if curr > 0 else 0.0
+
+        c1_trend = bool(curr > ma20 and ma20 > ma60 and ma60_rising)
+        c2_rs = bool((ret_1m > bench_1m) or (ret_3m > bench_3m))
+        c3_vol_dry = bool(vol_20d > 0 and vol_prev5d < vol_20d * 0.85)
+        c4_low_hold = bool(curr > swing_low)
+        c5_rebound = bool(
+            (curr > prev_close)
+            and (curr >= curr_open)
+            and (curr_vol > max(vol_prev5d * 1.25, prev_vol * 1.10))
+        )
+
+        near_ma = (abs((curr / ma20) - 1.0) <= 0.045) or (abs((curr / ma60) - 1.0) <= 0.05)
+        in_pullback_zone = (-18.0 <= dd_20d <= -2.5) or near_ma
+
+        breakdown_reasons = []
+        if curr < ma60:
+            breakdown_reasons.append("60일선 붕괴")
+        elif curr < ma20:
+            breakdown_reasons.append("20일선 이탈")
+        if not c4_low_hold:
+            breakdown_reasons.append("직전 저점 이탈")
 
     checks = {
         "c1_trend": c1_trend,
@@ -268,27 +424,19 @@ def analyze_stock(item, df, bench_1m, bench_3m, market):
     score = sum(checks.values())
 
     # 5단계 퍼널 분류
-    near_ma = (abs((curr / ma20) - 1.0) <= 0.045) or (abs((curr / ma50) - 1.0) <= 0.05)
-    in_pullback_zone = (-16.0 <= dd_20d <= -2.0) or near_ma
-
-    breakdown_reasons = []
-    if curr < ma50:
-        breakdown_reasons.append("50일선 이탈")
-    if not c4_low_hold:
-        breakdown_reasons.append("직전 저점 이탈")
-
     if breakdown_reasons:
         stage = "breakdown"
     elif c1_trend and c2_rs and c4_low_hold and c5_rebound and (dd_20d <= -1.0 or c3_vol_dry):
         stage = "rebound"
     elif c1_trend and c2_rs and c4_low_hold and in_pullback_zone:
         stage = "pullback"
-    elif c1_trend and (c2_rs or rs_3m > 0):
+    elif c1_trend and c2_rs:
         stage = "leader"
     else:
         stage = "neutral"
 
     last_date = df.index[-1].strftime("%Y-%m-%d")
+    fmt = (lambda x: round(x, 2)) if market == "US" else (lambda x: int(round(x)))
 
     return {
         "ticker": item["ticker"],
@@ -296,17 +444,19 @@ def analyze_stock(item, df, bench_1m, bench_3m, market):
         "name": item["name"],
         "sector": item["sector"],
         "market": market,
-        "price": round(curr, 2) if market == "US" else int(round(curr)),
+        "price": fmt(curr),
         "ret_1d": round(ret_1d, 2),
         "ret_1m": round(ret_1m, 2),
         "ret_3m": round(ret_3m, 2),
         "rs_1m": round(rs_1m, 2),
         "rs_3m": round(rs_3m, 2),
-        "ma20": round(ma20, 2) if market == "US" else int(round(ma20)),
-        "ma50": round(ma50, 2) if market == "US" else int(round(ma50)),
-        "ma200": round(ma200, 2) if market == "US" else int(round(ma200)),
+        "ma20": fmt(ma20),
+        "ma50": fmt(ma50),
+        "ma60": fmt(ma60),
+        "ma120": fmt(ma120),
+        "ma200": fmt(ma200),
         "dd_20d": round(dd_20d, 2),
-        "swing_low": round(swing_low, 2) if market == "US" else int(round(swing_low)),
+        "swing_low": fmt(swing_low),
         "stop_dist_pct": round(stop_dist_pct, 2),
         "vol_ratio": round(vol_ratio, 2),
         "checks": checks,
@@ -323,7 +473,7 @@ def build_market_data(market, bench_tickers, sector_list, stock_list):
         + [s["ticker"] for s in sector_list]
         + [s["ticker"] for s in stock_list]
     )
-    data_map = download_batch(all_tickers)
+    data_map = download_in_chunks(all_tickers, chunk_size=45)
 
     bench_stats = {}
     for key, t in bench_tickers.items():
@@ -345,7 +495,7 @@ def build_market_data(market, bench_tickers, sector_list, stock_list):
     sectors = []
     for s in sector_list:
         if s["ticker"] in data_map:
-            sectors.append(analyze_sector(s, data_map[s["ticker"]], main_bench["ret_1m"], main_bench["ret_3m"]))
+            sectors.append(analyze_sector(s, data_map[s["ticker"]], main_bench["ret_1m"], main_bench["ret_3m"], market))
     sectors.sort(key=lambda x: x["rs_score"], reverse=True)
 
     stocks = []
@@ -360,9 +510,8 @@ def build_market_data(market, bench_tickers, sector_list, stock_list):
             b3m = main_bench["ret_3m"]
         stocks.append(analyze_stock(st, data_map[st["ticker"]], b1m, b3m, market))
 
-    # 점수 높고 상대강도 강한 순으로 정렬
     stage_order = {"rebound": 0, "pullback": 1, "leader": 2, "breakdown": 3, "neutral": 4}
-    stocks.sort(key=lambda x: (stage_order.get(x["stage"], 9), -x["score"], -x["rs_1m"]))
+    stocks.sort(key=lambda x: (stage_order.get(x["stage"], 9), -x["score"], -(x["rs_1m"] + x["rs_3m"])))
 
     return {
         "benchmarks": bench_stats,
@@ -375,24 +524,15 @@ def main():
     kst = timezone(timedelta(hours=9))
     now_kst = datetime.now(kst).strftime("%Y-%m-%d %H:%M KST")
 
-    print("Fetching US market data...")
-    us_data = build_market_data(
-        "US",
-        {"main": "SPY"},
-        US_SECTORS,
-        US_STOCKS,
-    )
+    print("Fetching US market data (75 stocks + 12 sector ETFs)...")
+    us_data = build_market_data("US", {"main": "SPY"}, US_SECTORS, US_STOCKS)
 
-    print("Fetching KR market data...")
-    kr_data = build_market_data(
-        "KR",
-        {"main": "^KS11", "sub": "^KQ11"},
-        KR_SECTORS,
-        KR_STOCKS,
-    )
+    print("Fetching KR market data (77 stocks + 10 sector ETFs)...")
+    kr_data = build_market_data("KR", {"main": "^KS11", "sub": "^KQ11"}, KR_SECTORS, KR_STOCKS)
 
     output = {
         "updated_at": now_kst,
+        "version": "v2",
         "US": us_data,
         "KR": kr_data,
     }
@@ -400,7 +540,7 @@ def main():
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"Done! Saved data.json at {now_kst}")
+    print(f"Done! US={len(us_data['stocks'])}, KR={len(kr_data['stocks'])} saved at {now_kst}")
 
 
 if __name__ == "__main__":
