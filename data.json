@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18 21:11 KST",
-  "version": "v3",
+  "updated_at": "2026-12-18 21:25 KST",
+  "version": "v3.1",
   "US": {
     "benchmarks": {
       "main": {
@@ -164,6 +164,7 @@
         "ma60": 182.01,
         "ma120": 169.11,
         "ma200": 157.6,
+        "ma_gap_pct": 7.95,
         "dd_20d": -0.59,
         "swing_low": 174.28,
         "stop_dist_pct": 10.53,
@@ -177,6 +178,44 @@
         },
         "score": 5,
         "stage": "rebound",
+        "is_undercut": false,
+        "undercut_label": "",
+        "breakdown_reasons": [],
+        "last_date": "2026-12-17"
+      },
+      {
+        "ticker": "VRTX",
+        "code": "VRTX",
+        "name": "버텍스파마",
+        "sector": "헬스케어",
+        "market": "US",
+        "price": 528.35,
+        "ret_1d": 2.21,
+        "ret_1m": -1.1,
+        "ret_3m": 3.94,
+        "rs_1m": 0.72,
+        "rs_3m": 9.53,
+        "ma20": 533.1,
+        "ma50": 530.0,
+        "ma60": 527.48,
+        "ma120": 519.08,
+        "ma200": 490.06,
+        "ma_gap_pct": -0.31,
+        "dd_20d": -7.59,
+        "swing_low": 502.9,
+        "stop_dist_pct": 4.82,
+        "vol_ratio": 1.02,
+        "checks": {
+          "c1_trend": false,
+          "c2_rs": true,
+          "c3_vol_dry": true,
+          "c4_low_hold": true,
+          "c5_rebound": false
+        },
+        "score": 3,
+        "stage": "undercut",
+        "is_undercut": true,
+        "undercut_label": "50일선 -0.3% 언더컷",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -197,6 +236,7 @@
         "ma60": 25.24,
         "ma120": 22.82,
         "ma200": 19.69,
+        "ma_gap_pct": 26.01,
         "dd_20d": -6.23,
         "swing_low": 24.69,
         "stop_dist_pct": 22.99,
@@ -210,6 +250,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -230,6 +272,7 @@
         "ma60": 383.07,
         "ma120": 367.98,
         "ma200": 305.49,
+        "ma_gap_pct": 22.56,
         "dd_20d": -3.17,
         "swing_low": 337.23,
         "stop_dist_pct": 27.63,
@@ -243,6 +286,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -263,6 +308,7 @@
         "ma60": 354.2,
         "ma120": 345.28,
         "ma200": 349.55,
+        "ma_gap_pct": 8.28,
         "dd_20d": -2.78,
         "swing_low": 329.18,
         "stop_dist_pct": 15.5,
@@ -276,6 +322,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -296,6 +344,7 @@
         "ma60": 203.95,
         "ma120": 179.06,
         "ma200": 143.38,
+        "ma_gap_pct": 4.92,
         "dd_20d": -13.15,
         "swing_low": 205.01,
         "stop_dist_pct": 3.65,
@@ -309,6 +358,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -329,6 +380,7 @@
         "ma60": 888.63,
         "ma120": 819.88,
         "ma200": 770.52,
+        "ma_gap_pct": 11.75,
         "dd_20d": -4.15,
         "swing_low": 964.81,
         "stop_dist_pct": 5.75,
@@ -342,6 +394,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -362,6 +416,7 @@
         "ma60": 115.11,
         "ma120": 102.54,
         "ma200": 85.53,
+        "ma_gap_pct": 4.34,
         "dd_20d": -3.21,
         "swing_low": 96.94,
         "stop_dist_pct": 19.0,
@@ -375,6 +430,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -395,6 +452,7 @@
         "ma60": 41.1,
         "ma120": 39.67,
         "ma200": 36.32,
+        "ma_gap_pct": 3.45,
         "dd_20d": -3.34,
         "swing_low": 39.97,
         "stop_dist_pct": 6.63,
@@ -408,6 +466,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -428,6 +488,7 @@
         "ma60": 286.07,
         "ma120": 280.47,
         "ma200": 269.86,
+        "ma_gap_pct": 1.47,
         "dd_20d": -3.36,
         "swing_low": 272.23,
         "stop_dist_pct": 6.41,
@@ -441,6 +502,44 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
+        "breakdown_reasons": [],
+        "last_date": "2026-12-17"
+      },
+      {
+        "ticker": "AMD",
+        "code": "AMD",
+        "name": "AMD",
+        "sector": "AI·반도체",
+        "market": "US",
+        "price": 507.18,
+        "ret_1d": 11.6,
+        "ret_1m": 0.75,
+        "ret_3m": -9.4,
+        "rs_1m": 2.57,
+        "rs_3m": -3.81,
+        "ma20": 440.04,
+        "ma50": 496.19,
+        "ma60": 517.89,
+        "ma120": 512.43,
+        "ma200": 450.78,
+        "ma_gap_pct": 2.22,
+        "dd_20d": -8.62,
+        "swing_low": 370.4,
+        "stop_dist_pct": 26.97,
+        "vol_ratio": 1.22,
+        "checks": {
+          "c1_trend": true,
+          "c2_rs": true,
+          "c3_vol_dry": true,
+          "c4_low_hold": true,
+          "c5_rebound": false
+        },
+        "score": 4,
+        "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -461,6 +560,7 @@
         "ma60": 84.18,
         "ma120": 77.62,
         "ma200": 76.8,
+        "ma_gap_pct": 17.16,
         "dd_20d": -9.33,
         "swing_low": 86.43,
         "stop_dist_pct": 15.33,
@@ -474,6 +574,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -494,6 +596,7 @@
         "ma60": 159.57,
         "ma120": 160.17,
         "ma200": 138.98,
+        "ma_gap_pct": 15.54,
         "dd_20d": -3.7,
         "swing_low": 127.58,
         "stop_dist_pct": 28.92,
@@ -507,6 +610,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -527,6 +632,7 @@
         "ma60": 154.27,
         "ma120": 144.4,
         "ma200": 133.13,
+        "ma_gap_pct": 7.68,
         "dd_20d": -3.15,
         "swing_low": 144.97,
         "stop_dist_pct": 13.0,
@@ -540,6 +646,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -560,6 +668,7 @@
         "ma60": 321.27,
         "ma120": 306.0,
         "ma200": 270.1,
+        "ma_gap_pct": 16.15,
         "dd_20d": -5.9,
         "swing_low": 265.74,
         "stop_dist_pct": 27.4,
@@ -573,6 +682,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -593,6 +704,7 @@
         "ma60": 447.02,
         "ma120": 419.91,
         "ma200": 388.17,
+        "ma_gap_pct": 3.81,
         "dd_20d": -3.39,
         "swing_low": 463.87,
         "stop_dist_pct": 1.71,
@@ -606,6 +718,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -626,6 +740,7 @@
         "ma60": 96.92,
         "ma120": 93.0,
         "ma200": 89.17,
+        "ma_gap_pct": 7.33,
         "dd_20d": -2.42,
         "swing_low": 104.88,
         "stop_dist_pct": 1.34,
@@ -639,6 +754,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -659,6 +776,7 @@
         "ma60": 407.36,
         "ma120": 385.76,
         "ma200": 357.77,
+        "ma_gap_pct": 1.9,
         "dd_20d": -4.04,
         "swing_low": 423.37,
         "stop_dist_pct": 0.06,
@@ -672,6 +790,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -692,6 +812,7 @@
         "ma60": 685.54,
         "ma120": 635.16,
         "ma200": 573.0,
+        "ma_gap_pct": 3.35,
         "dd_20d": -0.71,
         "swing_low": 675.53,
         "stop_dist_pct": 5.13,
@@ -705,6 +826,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -725,6 +848,7 @@
         "ma60": 48.87,
         "ma120": 46.71,
         "ma200": 39.12,
+        "ma_gap_pct": 1.42,
         "dd_20d": -0.7,
         "swing_low": 49.19,
         "stop_dist_pct": 1.19,
@@ -738,6 +862,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -758,6 +884,7 @@
         "ma60": 255.46,
         "ma120": 254.88,
         "ma200": 249.48,
+        "ma_gap_pct": 1.19,
         "dd_20d": -5.32,
         "swing_low": 249.19,
         "stop_dist_pct": 3.95,
@@ -771,6 +898,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -791,6 +920,7 @@
         "ma60": 106.74,
         "ma120": 109.75,
         "ma200": 104.83,
+        "ma_gap_pct": 18.06,
         "dd_20d": -0.73,
         "swing_low": 91.03,
         "stop_dist_pct": 27.3,
@@ -804,6 +934,8 @@
         },
         "score": 4,
         "stage": "leader",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -824,6 +956,7 @@
         "ma60": 150.65,
         "ma120": 144.33,
         "ma200": 129.35,
+        "ma_gap_pct": 13.42,
         "dd_20d": -0.75,
         "swing_low": 155.56,
         "stop_dist_pct": 9.65,
@@ -837,6 +970,8 @@
         },
         "score": 4,
         "stage": "leader",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -857,6 +992,7 @@
         "ma60": 190.5,
         "ma120": 188.52,
         "ma200": 173.51,
+        "ma_gap_pct": 17.39,
         "dd_20d": -0.14,
         "swing_low": 186.32,
         "stop_dist_pct": 15.18,
@@ -870,6 +1006,8 @@
         },
         "score": 4,
         "stage": "leader",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -890,6 +1028,7 @@
         "ma60": 451.25,
         "ma120": 429.18,
         "ma200": 440.88,
+        "ma_gap_pct": 5.5,
         "dd_20d": -0.15,
         "swing_low": 391.86,
         "stop_dist_pct": 17.38,
@@ -903,6 +1042,8 @@
         },
         "score": 3,
         "stage": "leader",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -923,6 +1064,7 @@
         "ma60": 27.41,
         "ma120": 27.72,
         "ma200": 25.28,
+        "ma_gap_pct": 8.23,
         "dd_20d": -6.71,
         "swing_low": 31.44,
         "stop_dist_pct": -1.91,
@@ -936,6 +1078,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "직전 저점 이탈"
         ],
@@ -958,6 +1102,7 @@
         "ma60": 196.08,
         "ma120": 209.25,
         "ma200": 194.8,
+        "ma_gap_pct": -2.72,
         "dd_20d": -0.13,
         "swing_low": 138.97,
         "stop_dist_pct": 21.35,
@@ -971,8 +1116,10 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-2.7%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -993,6 +1140,7 @@
         "ma60": 74.42,
         "ma120": 84.56,
         "ma200": 95.27,
+        "ma_gap_pct": -5.54,
         "dd_20d": -1.44,
         "swing_low": 63.72,
         "stop_dist_pct": 6.05,
@@ -1006,8 +1154,10 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-5.5%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1028,6 +1178,7 @@
         "ma60": 87.31,
         "ma120": 96.24,
         "ma200": 90.2,
+        "ma_gap_pct": -11.54,
         "dd_20d": -4.53,
         "swing_low": 66.6,
         "stop_dist_pct": 8.05,
@@ -1041,8 +1192,10 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-11.5%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1063,6 +1216,7 @@
         "ma60": 228.86,
         "ma120": 198.08,
         "ma200": 175.66,
+        "ma_gap_pct": 14.88,
         "dd_20d": -13.14,
         "swing_low": 271.74,
         "stop_dist_pct": -1.05,
@@ -1076,6 +1230,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "직전 저점 이탈"
         ],
@@ -1098,6 +1254,7 @@
         "ma60": 243.85,
         "ma120": 225.9,
         "ma200": 188.51,
+        "ma_gap_pct": 0.63,
         "dd_20d": -13.39,
         "swing_low": 243.5,
         "stop_dist_pct": -1.0,
@@ -1111,43 +1268,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "직전 저점 이탈"
-        ],
-        "last_date": "2026-12-17"
-      },
-      {
-        "ticker": "VRTX",
-        "code": "VRTX",
-        "name": "버텍스파마",
-        "sector": "헬스케어",
-        "market": "US",
-        "price": 528.35,
-        "ret_1d": 2.21,
-        "ret_1m": -1.1,
-        "ret_3m": 3.94,
-        "rs_1m": 0.72,
-        "rs_3m": 9.53,
-        "ma20": 533.1,
-        "ma50": 530.0,
-        "ma60": 527.48,
-        "ma120": 519.08,
-        "ma200": 490.06,
-        "dd_20d": -7.59,
-        "swing_low": 502.9,
-        "stop_dist_pct": 4.82,
-        "vol_ratio": 1.02,
-        "checks": {
-          "c1_trend": false,
-          "c2_rs": true,
-          "c3_vol_dry": true,
-          "c4_low_hold": true,
-          "c5_rebound": false
-        },
-        "score": 3,
-        "stage": "breakdown",
-        "breakdown_reasons": [
-          "50일선 이탈"
         ],
         "last_date": "2026-12-17"
       },
@@ -1168,6 +1292,7 @@
         "ma60": 347.46,
         "ma120": 335.73,
         "ma200": 292.85,
+        "ma_gap_pct": -5.46,
         "dd_20d": -3.53,
         "swing_low": 297.69,
         "stop_dist_pct": 7.89,
@@ -1181,8 +1306,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-5.5%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1203,6 +1330,7 @@
         "ma60": 382.29,
         "ma120": 377.96,
         "ma200": 376.1,
+        "ma_gap_pct": -4.07,
         "dd_20d": -7.76,
         "swing_low": 299.31,
         "stop_dist_pct": 17.51,
@@ -1216,8 +1344,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-4.1%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1238,6 +1368,7 @@
         "ma60": 178.37,
         "ma120": 190.65,
         "ma200": 180.13,
+        "ma_gap_pct": -3.71,
         "dd_20d": -6.51,
         "swing_low": 164.22,
         "stop_dist_pct": 3.37,
@@ -1251,8 +1382,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-3.7%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1273,6 +1406,7 @@
         "ma60": 397.41,
         "ma120": 408.6,
         "ma200": 399.57,
+        "ma_gap_pct": -7.11,
         "dd_20d": -7.42,
         "swing_low": 320.1,
         "stop_dist_pct": 10.35,
@@ -1286,8 +1420,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-7.1%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1308,6 +1444,7 @@
         "ma60": 208.08,
         "ma120": 241.75,
         "ma200": 266.24,
+        "ma_gap_pct": -4.86,
         "dd_20d": -10.21,
         "swing_low": 170.05,
         "stop_dist_pct": 10.66,
@@ -1321,8 +1458,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-4.9%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1343,6 +1482,7 @@
         "ma60": 211.88,
         "ma120": 241.77,
         "ma200": 238.12,
+        "ma_gap_pct": -1.03,
         "dd_20d": -0.09,
         "swing_low": 148.7,
         "stop_dist_pct": 22.79,
@@ -1356,8 +1496,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-1.0%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1378,6 +1520,7 @@
         "ma60": 184.93,
         "ma120": 198.75,
         "ma200": 198.61,
+        "ma_gap_pct": -21.59,
         "dd_20d": -19.54,
         "swing_low": 126.54,
         "stop_dist_pct": 8.15,
@@ -1391,8 +1534,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-21.6%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1413,6 +1558,7 @@
         "ma60": 38.23,
         "ma120": 51.71,
         "ma200": 66.01,
+        "ma_gap_pct": -23.39,
         "dd_20d": -17.21,
         "swing_low": 22.5,
         "stop_dist_pct": 13.33,
@@ -1426,8 +1572,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-23.4%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1448,6 +1596,7 @@
         "ma60": 628.24,
         "ma120": 594.32,
         "ma200": 555.61,
+        "ma_gap_pct": 0.64,
         "dd_20d": -5.33,
         "swing_low": 657.16,
         "stop_dist_pct": -1.76,
@@ -1461,6 +1610,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "직전 저점 이탈"
         ],
@@ -1483,6 +1634,7 @@
         "ma60": 574.24,
         "ma120": 541.58,
         "ma200": 518.52,
+        "ma_gap_pct": -1.35,
         "dd_20d": -11.46,
         "swing_low": 573.13,
         "stop_dist_pct": 1.55,
@@ -1496,8 +1648,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-1.4%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1518,6 +1672,7 @@
         "ma60": 220.52,
         "ma120": 233.2,
         "ma200": 208.09,
+        "ma_gap_pct": -4.31,
         "dd_20d": -0.61,
         "swing_low": 173.99,
         "stop_dist_pct": 13.54,
@@ -1531,8 +1686,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-4.3%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1553,6 +1710,7 @@
         "ma60": 120.44,
         "ma120": 115.07,
         "ma200": 118.39,
+        "ma_gap_pct": -2.57,
         "dd_20d": -9.63,
         "swing_low": 124.8,
         "stop_dist_pct": -3.9,
@@ -1566,8 +1724,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-2.6%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -1589,6 +1749,7 @@
         "ma60": 161.32,
         "ma120": 155.16,
         "ma200": 148.07,
+        "ma_gap_pct": -1.62,
         "dd_20d": -7.54,
         "swing_low": 150.04,
         "stop_dist_pct": 5.81,
@@ -1602,8 +1763,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-1.6%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1624,6 +1787,7 @@
         "ma60": 283.67,
         "ma120": 268.72,
         "ma200": 245.89,
+        "ma_gap_pct": -1.01,
         "dd_20d": -5.97,
         "swing_low": 283.37,
         "stop_dist_pct": 0.53,
@@ -1637,8 +1801,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-1.0%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1659,6 +1825,7 @@
         "ma60": 1081.05,
         "ma120": 1074.72,
         "ma200": 1003.89,
+        "ma_gap_pct": -1.56,
         "dd_20d": -8.52,
         "swing_low": 966.1,
         "stop_dist_pct": 9.87,
@@ -1672,8 +1839,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-1.6%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1694,6 +1863,7 @@
         "ma60": 353.36,
         "ma120": 362.8,
         "ma200": 354.09,
+        "ma_gap_pct": 0.39,
         "dd_20d": -6.06,
         "swing_low": 370.38,
         "stop_dist_pct": -3.09,
@@ -1707,6 +1877,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "직전 저점 이탈"
         ],
@@ -1729,6 +1901,7 @@
         "ma60": 137.17,
         "ma120": 142.47,
         "ma200": 147.61,
+        "ma_gap_pct": -0.14,
         "dd_20d": -2.02,
         "swing_low": 123.24,
         "stop_dist_pct": 9.05,
@@ -1742,8 +1915,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-0.1%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1764,6 +1939,7 @@
         "ma60": 378.98,
         "ma120": 368.74,
         "ma200": 379.13,
+        "ma_gap_pct": -1.37,
         "dd_20d": -12.65,
         "swing_low": 357.64,
         "stop_dist_pct": 4.89,
@@ -1777,8 +1953,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-1.4%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1799,6 +1977,7 @@
         "ma60": 194.32,
         "ma120": 199.53,
         "ma200": 193.89,
+        "ma_gap_pct": 0.2,
         "dd_20d": -6.28,
         "swing_low": 201.34,
         "stop_dist_pct": -2.42,
@@ -1812,6 +1991,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "직전 저점 이탈"
         ],
@@ -1834,6 +2015,7 @@
         "ma60": 79.41,
         "ma120": 79.84,
         "ma200": 75.91,
+        "ma_gap_pct": -0.98,
         "dd_20d": -8.84,
         "swing_low": 67.8,
         "stop_dist_pct": 12.4,
@@ -1847,8 +2029,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-1.0%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1869,6 +2053,7 @@
         "ma60": 33.91,
         "ma120": 34.4,
         "ma200": 33.77,
+        "ma_gap_pct": 0.63,
         "dd_20d": -15.7,
         "swing_low": 37.9,
         "stop_dist_pct": -9.57,
@@ -1882,6 +2067,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "직전 저점 이탈"
         ],
@@ -1904,6 +2091,7 @@
         "ma60": 425.94,
         "ma120": 402.88,
         "ma200": 420.51,
+        "ma_gap_pct": -4.6,
         "dd_20d": -5.93,
         "swing_low": 394.47,
         "stop_dist_pct": 3.84,
@@ -1917,8 +2105,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-4.6%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1939,6 +2129,7 @@
         "ma60": 13.07,
         "ma120": 13.67,
         "ma200": 13.67,
+        "ma_gap_pct": -2.3,
         "dd_20d": -6.47,
         "swing_low": 11.8,
         "stop_dist_pct": 6.65,
@@ -1952,8 +2143,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-2.3%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -1974,6 +2167,7 @@
         "ma60": 412.3,
         "ma120": 428.27,
         "ma200": 422.28,
+        "ma_gap_pct": -4.22,
         "dd_20d": -4.95,
         "swing_low": 365.79,
         "stop_dist_pct": 6.14,
@@ -1987,8 +2181,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-4.2%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2009,6 +2205,7 @@
         "ma60": 343.55,
         "ma120": 331.33,
         "ma200": 309.87,
+        "ma_gap_pct": -4.83,
         "dd_20d": -8.56,
         "swing_low": 343.72,
         "stop_dist_pct": -4.56,
@@ -2022,8 +2219,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-4.8%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -2045,6 +2244,7 @@
         "ma60": 159.64,
         "ma120": 178.78,
         "ma200": 180.92,
+        "ma_gap_pct": -0.68,
         "dd_20d": -3.57,
         "swing_low": 122.39,
         "stop_dist_pct": 19.11,
@@ -2058,8 +2258,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-0.7%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2080,6 +2282,7 @@
         "ma60": 306.07,
         "ma120": 306.03,
         "ma200": 255.55,
+        "ma_gap_pct": -5.02,
         "dd_20d": -8.12,
         "swing_low": 279.25,
         "stop_dist_pct": 2.03,
@@ -2093,8 +2296,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-5.0%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2115,6 +2320,7 @@
         "ma60": 846.66,
         "ma120": 921.55,
         "ma200": 943.79,
+        "ma_gap_pct": -1.89,
         "dd_20d": -7.44,
         "swing_low": 671.79,
         "stop_dist_pct": 16.57,
@@ -2128,8 +2334,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-1.9%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2150,6 +2358,7 @@
         "ma60": 129.8,
         "ma120": 143.18,
         "ma200": 144.14,
+        "ma_gap_pct": -2.19,
         "dd_20d": -2.79,
         "swing_low": 106.39,
         "stop_dist_pct": 11.38,
@@ -2163,8 +2372,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-2.2%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2185,6 +2396,7 @@
         "ma60": 82.09,
         "ma120": 82.37,
         "ma200": 76.04,
+        "ma_gap_pct": -2.23,
         "dd_20d": -7.76,
         "swing_low": 70.04,
         "stop_dist_pct": 11.9,
@@ -2198,8 +2410,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-2.2%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2220,6 +2434,7 @@
         "ma60": 64.13,
         "ma120": 69.81,
         "ma200": 77.82,
+        "ma_gap_pct": -4.15,
         "dd_20d": -3.56,
         "swing_low": 57.93,
         "stop_dist_pct": 4.22,
@@ -2233,8 +2448,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-4.2%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2255,6 +2472,7 @@
         "ma60": 1528.41,
         "ma120": 1629.85,
         "ma200": 1587.56,
+        "ma_gap_pct": -5.24,
         "dd_20d": -3.29,
         "swing_low": 1245.87,
         "stop_dist_pct": 10.77,
@@ -2268,8 +2486,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-5.2%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2290,6 +2510,7 @@
         "ma60": 376.66,
         "ma120": 388.53,
         "ma200": 369.88,
+        "ma_gap_pct": -7.55,
         "dd_20d": -5.67,
         "swing_low": 344.88,
         "stop_dist_pct": 1.23,
@@ -2303,8 +2524,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-7.6%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2325,6 +2548,7 @@
         "ma60": 1621.6,
         "ma120": 1742.13,
         "ma200": 1726.92,
+        "ma_gap_pct": -9.27,
         "dd_20d": -7.34,
         "swing_low": 1410.62,
         "stop_dist_pct": 2.4,
@@ -2338,8 +2562,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-9.3%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2360,6 +2586,7 @@
         "ma60": 192.22,
         "ma120": 223.82,
         "ma200": 256.55,
+        "ma_gap_pct": -6.46,
         "dd_20d": -6.96,
         "swing_low": 143.4,
         "stop_dist_pct": 16.25,
@@ -2373,8 +2600,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-6.5%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2395,6 +2624,7 @@
         "ma60": 293.9,
         "ma120": 330.94,
         "ma200": 341.18,
+        "ma_gap_pct": -5.44,
         "dd_20d": -2.03,
         "swing_low": 190.91,
         "stop_dist_pct": 25.19,
@@ -2408,8 +2638,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-5.4%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2430,6 +2662,7 @@
         "ma60": 38.14,
         "ma120": 40.17,
         "ma200": 44.52,
+        "ma_gap_pct": -11.98,
         "dd_20d": -24.05,
         "swing_low": 30.33,
         "stop_dist_pct": 7.32,
@@ -2443,8 +2676,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-12.0%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2465,6 +2700,7 @@
         "ma60": 370.0,
         "ma120": 392.15,
         "ma200": 391.08,
+        "ma_gap_pct": -7.13,
         "dd_20d": -8.62,
         "swing_low": 301.43,
         "stop_dist_pct": 9.12,
@@ -2478,8 +2714,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-7.1%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2500,6 +2738,7 @@
         "ma60": 36.65,
         "ma120": 44.08,
         "ma200": 52.95,
+        "ma_gap_pct": -7.56,
         "dd_20d": -4.57,
         "swing_low": 29.25,
         "stop_dist_pct": 10.25,
@@ -2513,8 +2752,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-7.6%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2535,6 +2776,7 @@
         "ma60": 13.64,
         "ma120": 17.82,
         "ma200": 24.66,
+        "ma_gap_pct": -4.98,
         "dd_20d": -6.25,
         "swing_low": 10.52,
         "stop_dist_pct": 14.4,
@@ -2548,8 +2790,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-5.0%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2570,6 +2814,7 @@
         "ma60": 118.72,
         "ma120": 142.84,
         "ma200": 147.42,
+        "ma_gap_pct": -10.88,
         "dd_20d": -1.92,
         "swing_low": 92.71,
         "stop_dist_pct": 7.78,
@@ -2583,8 +2828,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-10.9%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2605,6 +2852,7 @@
         "ma60": 186.27,
         "ma120": 179.16,
         "ma200": 159.0,
+        "ma_gap_pct": -12.59,
         "dd_20d": -12.63,
         "swing_low": 166.0,
         "stop_dist_pct": -2.16,
@@ -2618,8 +2866,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-12.6%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -2641,6 +2891,7 @@
         "ma60": 655.61,
         "ma120": 753.77,
         "ma200": 784.08,
+        "ma_gap_pct": -8.34,
         "dd_20d": -5.79,
         "swing_low": 512.51,
         "stop_dist_pct": 10.03,
@@ -2654,8 +2905,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-8.3%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2676,6 +2929,7 @@
         "ma60": 330.3,
         "ma120": 353.88,
         "ma200": 328.31,
+        "ma_gap_pct": -16.6,
         "dd_20d": -20.06,
         "swing_low": 254.55,
         "stop_dist_pct": 5.64,
@@ -2689,8 +2943,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-16.6%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2711,6 +2967,7 @@
         "ma60": 138.81,
         "ma120": 166.98,
         "ma200": 161.84,
+        "ma_gap_pct": -21.74,
         "dd_20d": -9.32,
         "swing_low": 67.02,
         "stop_dist_pct": 30.59,
@@ -2724,8 +2981,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-21.7%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2746,6 +3005,7 @@
         "ma60": 141.54,
         "ma120": 154.56,
         "ma200": 166.14,
+        "ma_gap_pct": -29.7,
         "dd_20d": -19.62,
         "swing_low": 90.32,
         "stop_dist_pct": 2.75,
@@ -2759,8 +3019,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-29.7%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -2781,6 +3043,7 @@
         "ma60": 1011.76,
         "ma120": 934.38,
         "ma200": 887.82,
+        "ma_gap_pct": -0.6,
         "dd_20d": -5.86,
         "swing_low": 1040.67,
         "stop_dist_pct": -0.95,
@@ -2794,8 +3057,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-0.6%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -2817,6 +3082,7 @@
         "ma60": 1003.27,
         "ma120": 955.53,
         "ma200": 959.08,
+        "ma_gap_pct": -0.51,
         "dd_20d": -8.83,
         "swing_low": 1071.22,
         "stop_dist_pct": -5.05,
@@ -2830,8 +3096,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-0.5%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -2853,6 +3121,7 @@
         "ma60": 56.14,
         "ma120": 60.44,
         "ma200": 69.69,
+        "ma_gap_pct": -3.63,
         "dd_20d": -13.7,
         "swing_low": 59.01,
         "stop_dist_pct": -7.91,
@@ -2866,8 +3135,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-3.6%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -2889,6 +3160,7 @@
         "ma60": 287.6,
         "ma120": 289.63,
         "ma200": 312.94,
+        "ma_gap_pct": 1.62,
         "dd_20d": -6.37,
         "swing_low": 302.7,
         "stop_dist_pct": -1.86,
@@ -2902,6 +3174,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "직전 저점 이탈"
         ],
@@ -2924,6 +3198,7 @@
         "ma60": 573.23,
         "ma120": 559.62,
         "ma200": 557.37,
+        "ma_gap_pct": -0.62,
         "dd_20d": -7.33,
         "swing_low": 613.29,
         "stop_dist_pct": -5.26,
@@ -2937,8 +3212,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-0.6%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -2960,6 +3237,7 @@
         "ma60": 1316.88,
         "ma120": 1247.5,
         "ma200": 1147.37,
+        "ma_gap_pct": -1.64,
         "dd_20d": -8.7,
         "swing_low": 1372.74,
         "stop_dist_pct": -3.6,
@@ -2973,8 +3251,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-1.6%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -2996,6 +3276,7 @@
         "ma60": 255.05,
         "ma120": 264.08,
         "ma200": 287.77,
+        "ma_gap_pct": -0.35,
         "dd_20d": -5.65,
         "swing_low": 260.86,
         "stop_dist_pct": -1.12,
@@ -3009,8 +3290,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-0.3%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3032,6 +3315,7 @@
         "ma60": 102.09,
         "ma120": 102.52,
         "ma200": 100.66,
+        "ma_gap_pct": -0.87,
         "dd_20d": -8.33,
         "swing_low": 108.28,
         "stop_dist_pct": -5.35,
@@ -3045,8 +3329,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-0.9%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3068,6 +3354,7 @@
         "ma60": 81.55,
         "ma120": 82.92,
         "ma200": 85.31,
+        "ma_gap_pct": -1.66,
         "dd_20d": -8.18,
         "swing_low": 82.34,
         "stop_dist_pct": -1.24,
@@ -3081,8 +3368,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-1.7%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3104,6 +3393,7 @@
         "ma60": 302.29,
         "ma120": 309.85,
         "ma200": 313.71,
+        "ma_gap_pct": -5.45,
         "dd_20d": -13.14,
         "swing_low": 305.08,
         "stop_dist_pct": -4.88,
@@ -3117,8 +3407,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-5.4%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3140,6 +3432,7 @@
         "ma60": 1125.26,
         "ma120": 1103.48,
         "ma200": 1063.2,
+        "ma_gap_pct": -3.9,
         "dd_20d": -7.56,
         "swing_low": 1097.91,
         "stop_dist_pct": -0.45,
@@ -3153,8 +3446,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-3.9%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3176,6 +3471,7 @@
         "ma60": 39.65,
         "ma120": 43.04,
         "ma200": 42.15,
+        "ma_gap_pct": 0.6,
         "dd_20d": -4.65,
         "swing_low": 40.47,
         "stop_dist_pct": -0.65,
@@ -3189,6 +3485,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "직전 저점 이탈"
         ],
@@ -3211,6 +3509,7 @@
         "ma60": 312.11,
         "ma120": 323.79,
         "ma200": 319.53,
+        "ma_gap_pct": -4.98,
         "dd_20d": -7.41,
         "swing_low": 302.35,
         "stop_dist_pct": -1.42,
@@ -3224,8 +3523,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-5.0%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3247,6 +3548,7 @@
         "ma60": 430.07,
         "ma120": 444.6,
         "ma200": 448.23,
+        "ma_gap_pct": -8.18,
         "dd_20d": -10.68,
         "swing_low": 386.1,
         "stop_dist_pct": 0.95,
@@ -3260,8 +3562,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-8.2%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -3282,6 +3586,7 @@
         "ma60": 92.66,
         "ma120": 97.47,
         "ma200": 96.4,
+        "ma_gap_pct": -3.61,
         "dd_20d": -9.9,
         "swing_low": 89.38,
         "stop_dist_pct": 0.07,
@@ -3295,8 +3600,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-3.6%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -3317,6 +3624,7 @@
         "ma60": 155.39,
         "ma120": 172.2,
         "ma200": 171.22,
+        "ma_gap_pct": -4.08,
         "dd_20d": -6.74,
         "swing_low": 146.48,
         "stop_dist_pct": 1.17,
@@ -3330,8 +3638,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-4.1%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -3352,6 +3662,7 @@
         "ma60": 101.13,
         "ma120": 107.95,
         "ma200": 120.87,
+        "ma_gap_pct": -9.48,
         "dd_20d": -16.47,
         "swing_low": 91.44,
         "stop_dist_pct": 1.01,
@@ -3365,8 +3676,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-9.5%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -3387,6 +3700,7 @@
         "ma60": 865.47,
         "ma120": 943.68,
         "ma200": 935.87,
+        "ma_gap_pct": -5.1,
         "dd_20d": -8.09,
         "swing_low": 768.19,
         "stop_dist_pct": 5.69,
@@ -3400,8 +3714,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-5.1%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -3422,6 +3738,7 @@
         "ma60": 306.14,
         "ma120": 326.65,
         "ma200": 333.82,
+        "ma_gap_pct": -6.26,
         "dd_20d": -7.14,
         "swing_low": 283.12,
         "stop_dist_pct": -1.14,
@@ -3435,8 +3752,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-6.3%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3458,6 +3777,7 @@
         "ma60": 305.08,
         "ma120": 310.11,
         "ma200": 333.67,
+        "ma_gap_pct": -11.7,
         "dd_20d": -13.85,
         "swing_low": 272.51,
         "stop_dist_pct": 0.55,
@@ -3471,8 +3791,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-11.7%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -3493,6 +3815,7 @@
         "ma60": 504.69,
         "ma120": 480.21,
         "ma200": 447.73,
+        "ma_gap_pct": -12.62,
         "dd_20d": -16.58,
         "swing_low": 446.13,
         "stop_dist_pct": -1.58,
@@ -3506,8 +3829,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-12.6%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3529,6 +3854,7 @@
         "ma60": 234.63,
         "ma120": 242.73,
         "ma200": 242.28,
+        "ma_gap_pct": -13.56,
         "dd_20d": -14.58,
         "swing_low": 197.42,
         "stop_dist_pct": 2.48,
@@ -3542,8 +3868,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-13.6%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -3564,6 +3892,7 @@
         "ma60": 391.34,
         "ma120": 451.36,
         "ma200": 442.63,
+        "ma_gap_pct": -11.05,
         "dd_20d": -11.17,
         "swing_low": 296.29,
         "stop_dist_pct": 9.27,
@@ -3577,8 +3906,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-11.0%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -3599,6 +3930,7 @@
         "ma60": 241.81,
         "ma120": 277.4,
         "ma200": 278.79,
+        "ma_gap_pct": -11.09,
         "dd_20d": -9.91,
         "swing_low": 183.4,
         "stop_dist_pct": 8.14,
@@ -3612,8 +3944,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-11.1%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -3634,6 +3968,7 @@
         "ma60": 26.08,
         "ma120": 34.44,
         "ma200": 45.11,
+        "ma_gap_pct": -15.32,
         "dd_20d": -14.36,
         "swing_low": 17.86,
         "stop_dist_pct": 11.67,
@@ -3647,8 +3982,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-15.3%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -3669,6 +4006,7 @@
         "ma60": 3.04,
         "ma120": 4.06,
         "ma200": 5.87,
+        "ma_gap_pct": -20.73,
         "dd_20d": -23.13,
         "swing_low": 1.85,
         "stop_dist_pct": 14.35,
@@ -3682,8 +4020,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-20.7%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -3704,6 +4044,7 @@
         "ma60": 105.68,
         "ma120": 138.31,
         "ma200": 158.74,
+        "ma_gap_pct": -24.49,
         "dd_20d": -23.29,
         "swing_low": 71.28,
         "stop_dist_pct": 3.82,
@@ -3717,8 +4058,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈"
+          "50일선 이탈 (-24.5%)"
         ],
         "last_date": "2026-12-17"
       },
@@ -3739,6 +4082,7 @@
         "ma60": 115.59,
         "ma120": 122.89,
         "ma200": 119.71,
+        "ma_gap_pct": -3.86,
         "dd_20d": -11.83,
         "swing_low": 114.15,
         "stop_dist_pct": -2.2,
@@ -3752,8 +4096,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-3.9%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3775,6 +4121,7 @@
         "ma60": 328.01,
         "ma120": 338.33,
         "ma200": 323.73,
+        "ma_gap_pct": -7.99,
         "dd_20d": -8.79,
         "swing_low": 309.49,
         "stop_dist_pct": -2.85,
@@ -3788,8 +4135,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-8.0%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3811,6 +4160,7 @@
         "ma60": 66.92,
         "ma120": 70.19,
         "ma200": 71.48,
+        "ma_gap_pct": -11.44,
         "dd_20d": -14.91,
         "swing_low": 63.29,
         "stop_dist_pct": -7.4,
@@ -3824,8 +4174,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-11.4%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3847,6 +4199,7 @@
         "ma60": 14.79,
         "ma120": 16.26,
         "ma200": 16.56,
+        "ma_gap_pct": -13.34,
         "dd_20d": -12.25,
         "swing_low": 12.61,
         "stop_dist_pct": 0.0,
@@ -3860,8 +4213,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-13.3%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3883,6 +4238,7 @@
         "ma60": 171.73,
         "ma120": 155.76,
         "ma200": 125.42,
+        "ma_gap_pct": -23.48,
         "dd_20d": -15.25,
         "swing_low": 134.76,
         "stop_dist_pct": -4.51,
@@ -3896,8 +4252,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-23.5%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3919,6 +4277,7 @@
         "ma60": 11.39,
         "ma120": 13.49,
         "ma200": 18.43,
+        "ma_gap_pct": -12.54,
         "dd_20d": -19.57,
         "swing_low": 9.56,
         "stop_dist_pct": -2.03,
@@ -3932,8 +4291,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-12.5%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3955,6 +4316,7 @@
         "ma60": 212.7,
         "ma120": 219.44,
         "ma200": 220.24,
+        "ma_gap_pct": -23.55,
         "dd_20d": -24.96,
         "swing_low": 190.95,
         "stop_dist_pct": -17.46,
@@ -3968,8 +4330,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-23.5%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -3991,6 +4355,7 @@
         "ma60": 212.11,
         "ma120": 207.31,
         "ma200": 195.86,
+        "ma_gap_pct": -23.65,
         "dd_20d": -20.31,
         "swing_low": 167.41,
         "stop_dist_pct": -5.13,
@@ -4004,8 +4369,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-23.6%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -4027,6 +4394,7 @@
         "ma60": 8.08,
         "ma120": 9.44,
         "ma200": 10.56,
+        "ma_gap_pct": -18.89,
         "dd_20d": -19.17,
         "swing_low": 6.47,
         "stop_dist_pct": -5.81,
@@ -4040,8 +4408,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-18.9%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -4063,6 +4433,7 @@
         "ma60": 113.53,
         "ma120": 117.56,
         "ma200": 111.36,
+        "ma_gap_pct": -27.51,
         "dd_20d": -16.32,
         "swing_low": 86.85,
         "stop_dist_pct": -9.74,
@@ -4076,8 +4447,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-27.5%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -4099,6 +4472,7 @@
         "ma60": 4.76,
         "ma120": 6.07,
         "ma200": 7.48,
+        "ma_gap_pct": -25.53,
         "dd_20d": -22.94,
         "swing_low": 3.46,
         "stop_dist_pct": -2.98,
@@ -4112,8 +4486,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-25.5%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -4135,6 +4511,7 @@
         "ma60": 3.98,
         "ma120": 4.71,
         "ma200": 5.16,
+        "ma_gap_pct": -27.82,
         "dd_20d": -24.86,
         "swing_low": 3.02,
         "stop_dist_pct": -11.03,
@@ -4148,8 +4525,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-27.8%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -4171,6 +4550,7 @@
         "ma60": 5.15,
         "ma120": 7.11,
         "ma200": 8.82,
+        "ma_gap_pct": -41.65,
         "dd_20d": -34.7,
         "swing_low": 2.97,
         "stop_dist_pct": -10.82,
@@ -4184,8 +4564,10 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "50일선 이탈",
+          "50일선 이탈 (-41.7%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-17"
@@ -4207,6 +4589,7 @@
         "ma60": 382.52,
         "ma120": 466.12,
         "ma200": 453.56,
+        "ma_gap_pct": 10.64,
         "dd_20d": -0.9,
         "swing_low": 377.86,
         "stop_dist_pct": 8.86,
@@ -4220,6 +4603,8 @@
         },
         "score": 4,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4240,6 +4625,7 @@
         "ma60": 216.09,
         "ma120": 225.0,
         "ma200": 227.0,
+        "ma_gap_pct": 4.66,
         "dd_20d": -9.37,
         "swing_low": 136.88,
         "stop_dist_pct": 35.5,
@@ -4253,6 +4639,8 @@
         },
         "score": 4,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4273,6 +4661,7 @@
         "ma60": 257.45,
         "ma120": 289.39,
         "ma200": 264.82,
+        "ma_gap_pct": 0.64,
         "dd_20d": -0.93,
         "swing_low": 178.7,
         "stop_dist_pct": 24.86,
@@ -4286,6 +4675,8 @@
         },
         "score": 4,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4306,6 +4697,7 @@
         "ma60": 1312.02,
         "ma120": 1309.03,
         "ma200": 1343.38,
+        "ma_gap_pct": 18.84,
         "dd_20d": -0.3,
         "swing_low": 1283.3,
         "stop_dist_pct": 16.67,
@@ -4319,6 +4711,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4339,6 +4733,7 @@
         "ma60": 246.73,
         "ma120": 274.71,
         "ma200": 296.32,
+        "ma_gap_pct": 22.89,
         "dd_20d": -0.61,
         "swing_low": 218.67,
         "stop_dist_pct": 23.91,
@@ -4352,6 +4747,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4372,6 +4769,7 @@
         "ma60": 346.28,
         "ma120": 418.66,
         "ma200": 425.12,
+        "ma_gap_pct": 16.04,
         "dd_20d": -0.92,
         "swing_low": 288.91,
         "stop_dist_pct": 23.98,
@@ -4385,6 +4783,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4405,6 +4805,7 @@
         "ma60": 620.87,
         "ma120": 633.46,
         "ma200": 641.59,
+        "ma_gap_pct": 6.7,
         "dd_20d": -6.96,
         "swing_low": 539.65,
         "stop_dist_pct": 17.3,
@@ -4418,6 +4819,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4438,6 +4841,7 @@
         "ma60": 219.41,
         "ma120": 221.24,
         "ma200": 226.09,
+        "ma_gap_pct": 0.04,
         "dd_20d": -7.27,
         "swing_low": 211.58,
         "stop_dist_pct": 4.31,
@@ -4451,6 +4855,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4471,6 +4877,7 @@
         "ma60": 635.11,
         "ma120": 742.5,
         "ma200": 713.96,
+        "ma_gap_pct": 7.89,
         "dd_20d": -0.64,
         "swing_low": 495.34,
         "stop_dist_pct": 21.47,
@@ -4484,6 +4891,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4504,6 +4913,7 @@
         "ma60": 170.46,
         "ma120": 170.29,
         "ma200": 170.75,
+        "ma_gap_pct": 0.25,
         "dd_20d": -6.9,
         "swing_low": 154.52,
         "stop_dist_pct": 8.03,
@@ -4517,6 +4927,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4537,6 +4949,7 @@
         "ma60": 29.89,
         "ma120": 32.33,
         "ma200": 32.41,
+        "ma_gap_pct": 34.85,
         "dd_20d": -4.46,
         "swing_low": 30.65,
         "stop_dist_pct": 23.07,
@@ -4550,6 +4963,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4570,6 +4985,7 @@
         "ma60": 339.28,
         "ma120": 357.6,
         "ma200": 404.02,
+        "ma_gap_pct": 29.06,
         "dd_20d": -2.79,
         "swing_low": 378.0,
         "stop_dist_pct": 16.01,
@@ -4583,6 +4999,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4603,6 +5021,7 @@
         "ma60": 338.01,
         "ma120": 357.94,
         "ma200": 367.21,
+        "ma_gap_pct": 16.43,
         "dd_20d": -0.15,
         "swing_low": 300.75,
         "stop_dist_pct": 22.7,
@@ -4616,6 +5035,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4636,6 +5057,7 @@
         "ma60": 663.83,
         "ma120": 638.13,
         "ma200": 626.79,
+        "ma_gap_pct": 8.37,
         "dd_20d": -1.21,
         "swing_low": 621.97,
         "stop_dist_pct": 11.63,
@@ -4649,6 +5071,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4669,6 +5093,7 @@
         "ma60": 321.32,
         "ma120": 325.48,
         "ma200": 329.38,
+        "ma_gap_pct": 1.44,
         "dd_20d": -0.77,
         "swing_low": 285.55,
         "stop_dist_pct": 11.36,
@@ -4682,6 +5107,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4702,6 +5129,7 @@
         "ma60": 219.29,
         "ma120": 242.59,
         "ma200": 246.47,
+        "ma_gap_pct": 10.84,
         "dd_20d": -0.39,
         "swing_low": 221.69,
         "stop_dist_pct": 7.98,
@@ -4715,6 +5143,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4735,6 +5165,7 @@
         "ma60": 121.43,
         "ma120": 140.03,
         "ma200": 158.31,
+        "ma_gap_pct": 14.67,
         "dd_20d": -9.27,
         "swing_low": 97.63,
         "stop_dist_pct": 27.1,
@@ -4748,6 +5179,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4768,6 +5201,7 @@
         "ma60": 130.16,
         "ma120": 127.11,
         "ma200": 132.18,
+        "ma_gap_pct": 1.92,
         "dd_20d": -7.41,
         "swing_low": 121.45,
         "stop_dist_pct": 9.86,
@@ -4781,6 +5215,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4801,6 +5237,7 @@
         "ma60": 43.98,
         "ma120": 45.2,
         "ma200": 50.33,
+        "ma_gap_pct": 2.74,
         "dd_20d": -2.33,
         "swing_low": 42.56,
         "stop_dist_pct": 6.13,
@@ -4814,6 +5251,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4834,6 +5273,7 @@
         "ma60": 468.26,
         "ma120": 437.37,
         "ma200": 438.77,
+        "ma_gap_pct": 1.64,
         "dd_20d": -4.33,
         "swing_low": 457.58,
         "stop_dist_pct": 5.4,
@@ -4847,6 +5287,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4867,6 +5309,7 @@
         "ma60": 319.22,
         "ma120": 333.91,
         "ma200": 323.78,
+        "ma_gap_pct": 3.57,
         "dd_20d": -4.95,
         "swing_low": 324.41,
         "stop_dist_pct": 2.24,
@@ -4880,6 +5323,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4900,6 +5345,7 @@
         "ma60": 260.39,
         "ma120": 263.64,
         "ma200": 272.71,
+        "ma_gap_pct": 3.57,
         "dd_20d": -1.28,
         "swing_low": 230.53,
         "stop_dist_pct": 13.99,
@@ -4913,6 +5359,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4933,6 +5381,7 @@
         "ma60": 842.27,
         "ma120": 892.73,
         "ma200": 800.22,
+        "ma_gap_pct": 7.96,
         "dd_20d": -1.96,
         "swing_low": 653.88,
         "stop_dist_pct": 23.95,
@@ -4946,6 +5395,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4966,6 +5417,7 @@
         "ma60": 533.51,
         "ma120": 535.15,
         "ma200": 562.18,
+        "ma_gap_pct": 0.77,
         "dd_20d": -8.27,
         "swing_low": 527.15,
         "stop_dist_pct": 3.58,
@@ -4979,6 +5431,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -4999,6 +5453,7 @@
         "ma60": 129.19,
         "ma120": 147.31,
         "ma200": 170.78,
+        "ma_gap_pct": 4.4,
         "dd_20d": -1.82,
         "swing_low": 108.37,
         "stop_dist_pct": 18.57,
@@ -5012,6 +5467,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -5032,6 +5489,7 @@
         "ma60": 738.15,
         "ma120": 787.71,
         "ma200": 809.59,
+        "ma_gap_pct": 2.6,
         "dd_20d": -0.21,
         "swing_low": 524.03,
         "stop_dist_pct": 25.08,
@@ -5045,6 +5503,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -5065,6 +5525,7 @@
         "ma60": 58.67,
         "ma120": 65.6,
         "ma200": 76.25,
+        "ma_gap_pct": 1.46,
         "dd_20d": -7.63,
         "swing_low": 52.91,
         "stop_dist_pct": 6.76,
@@ -5078,6 +5539,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       },
@@ -5098,6 +5561,7 @@
         "ma60": 122.06,
         "ma120": 131.5,
         "ma200": 148.14,
+        "ma_gap_pct": 1.14,
         "dd_20d": -0.87,
         "swing_low": 92.27,
         "stop_dist_pct": 23.11,
@@ -5111,6 +5575,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-17"
       }
@@ -5249,6 +5715,42 @@
     ],
     "stocks": [
       {
+        "ticker": "271560.KS",
+        "code": "271560",
+        "name": "오리온",
+        "sector": "K뷰티·소비",
+        "market": "KR",
+        "price": 115900,
+        "ret_1d": -0.6,
+        "ret_1m": -2.03,
+        "ret_3m": 4.04,
+        "rs_1m": -2.28,
+        "rs_3m": 27.37,
+        "ma20": 116250,
+        "ma50": 114310,
+        "ma60": 113243,
+        "ma120": 120779,
+        "ma200": 124874,
+        "ma_gap_pct": -0.3,
+        "dd_20d": -5.0,
+        "swing_low": 110900,
+        "stop_dist_pct": 4.31,
+        "vol_ratio": 1.66,
+        "checks": {
+          "c1_trend": false,
+          "c2_rs": true,
+          "c3_vol_dry": true,
+          "c4_low_hold": true,
+          "c5_rebound": false
+        },
+        "score": 3,
+        "stage": "undercut",
+        "is_undercut": true,
+        "undercut_label": "20일선 -0.3% 언더컷",
+        "breakdown_reasons": [],
+        "last_date": "2026-12-18"
+      },
+      {
         "ticker": "263860.KQ",
         "code": "263860",
         "name": "지니언스",
@@ -5265,6 +5767,7 @@
         "ma60": 35265,
         "ma120": 24805,
         "ma200": 20695,
+        "ma_gap_pct": 15.76,
         "dd_20d": -16.47,
         "swing_low": 33100,
         "stop_dist_pct": 49.0,
@@ -5278,6 +5781,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5298,6 +5803,7 @@
         "ma60": 6077,
         "ma120": 4785,
         "ma200": 4510,
+        "ma_gap_pct": 18.31,
         "dd_20d": -14.06,
         "swing_low": 7530,
         "stop_dist_pct": 31.55,
@@ -5311,6 +5817,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5331,6 +5839,7 @@
         "ma60": 17682,
         "ma120": 12993,
         "ma200": 11858,
+        "ma_gap_pct": 26.16,
         "dd_20d": -10.18,
         "swing_low": 18640,
         "stop_dist_pct": 32.95,
@@ -5344,6 +5853,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5364,10 +5875,11 @@
         "ma60": 17368,
         "ma120": 17073,
         "ma200": 20071,
+        "ma_gap_pct": 22.16,
         "dd_20d": -12.5,
         "swing_low": 20450,
         "stop_dist_pct": 8.71,
-        "vol_ratio": 1.03,
+        "vol_ratio": 1.1,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -5377,6 +5889,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5397,6 +5911,7 @@
         "ma60": 348500,
         "ma120": 383842,
         "ma200": 441147,
+        "ma_gap_pct": 6.15,
         "dd_20d": -11.48,
         "swing_low": 369000,
         "stop_dist_pct": 11.4,
@@ -5410,6 +5925,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5430,6 +5947,7 @@
         "ma60": 292683,
         "ma120": 257992,
         "ma200": 228733,
+        "ma_gap_pct": 5.13,
         "dd_20d": -5.43,
         "swing_low": 311000,
         "stop_dist_pct": 10.63,
@@ -5443,6 +5961,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5463,10 +5983,11 @@
         "ma60": 16233,
         "ma120": 16848,
         "ma200": 18096,
+        "ma_gap_pct": 15.4,
         "dd_20d": -8.56,
         "swing_low": 12270,
         "stop_dist_pct": 37.59,
-        "vol_ratio": 0.56,
+        "vol_ratio": 0.62,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -5476,6 +5997,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5496,6 +6019,7 @@
         "ma60": 20016,
         "ma120": 17984,
         "ma200": 22135,
+        "ma_gap_pct": 6.7,
         "dd_20d": -9.24,
         "swing_low": 21050,
         "stop_dist_pct": 14.26,
@@ -5509,6 +6033,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5529,10 +6055,11 @@
         "ma60": 20744,
         "ma120": 23408,
         "ma200": 32905,
+        "ma_gap_pct": 5.19,
         "dd_20d": -13.03,
         "swing_low": 24500,
         "stop_dist_pct": 0.81,
-        "vol_ratio": 0.64,
+        "vol_ratio": 0.67,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -5542,6 +6069,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5562,6 +6091,7 @@
         "ma60": 8990,
         "ma120": 8561,
         "ma200": 11350,
+        "ma_gap_pct": 5.13,
         "dd_20d": -8.56,
         "swing_low": 8930,
         "stop_dist_pct": 12.02,
@@ -5575,6 +6105,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5595,10 +6127,11 @@
         "ma60": 41460,
         "ma120": 37887,
         "ma200": 38459,
+        "ma_gap_pct": 6.29,
         "dd_20d": -8.91,
         "swing_low": 39500,
         "stop_dist_pct": 12.22,
-        "vol_ratio": 0.88,
+        "vol_ratio": 0.9,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -5608,6 +6141,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5628,6 +6163,7 @@
         "ma60": 11530,
         "ma120": 11870,
         "ma200": 12993,
+        "ma_gap_pct": 0.31,
         "dd_20d": -6.93,
         "swing_low": 11800,
         "stop_dist_pct": 2.4,
@@ -5641,6 +6177,8 @@
         },
         "score": 4,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5661,10 +6199,11 @@
         "ma60": 129910,
         "ma120": 93417,
         "ma200": 80566,
+        "ma_gap_pct": 60.94,
         "dd_20d": -3.7,
         "swing_low": 158200,
         "stop_dist_pct": 51.32,
-        "vol_ratio": 1.08,
+        "vol_ratio": 1.17,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -5674,6 +6213,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5694,6 +6235,7 @@
         "ma60": 11230,
         "ma120": 9672,
         "ma200": 9577,
+        "ma_gap_pct": 33.97,
         "dd_20d": -17.11,
         "swing_low": 9820,
         "stop_dist_pct": 54.95,
@@ -5707,6 +6249,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5727,10 +6271,11 @@
         "ma60": 133962,
         "ma120": 144162,
         "ma200": 197304,
+        "ma_gap_pct": 30.58,
         "dd_20d": -5.66,
         "swing_low": 162600,
         "stop_dist_pct": 22.01,
-        "vol_ratio": 1.33,
+        "vol_ratio": 1.36,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -5740,6 +6285,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5760,6 +6307,7 @@
         "ma60": 21892,
         "ma120": 20326,
         "ma200": 27937,
+        "ma_gap_pct": 29.68,
         "dd_20d": -8.81,
         "swing_low": 20600,
         "stop_dist_pct": 32.57,
@@ -5773,6 +6321,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5793,10 +6343,11 @@
         "ma60": 34232,
         "ma120": 31468,
         "ma200": 35718,
+        "ma_gap_pct": 8.83,
         "dd_20d": -5.7,
         "swing_low": 39900,
         "stop_dist_pct": 15.38,
-        "vol_ratio": 0.77,
+        "vol_ratio": 0.78,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -5806,6 +6357,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5826,6 +6379,7 @@
         "ma60": 223112,
         "ma120": 219554,
         "ma200": 206653,
+        "ma_gap_pct": 17.17,
         "dd_20d": -4.85,
         "swing_low": 172500,
         "stop_dist_pct": 39.37,
@@ -5839,6 +6393,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5859,6 +6415,7 @@
         "ma60": 6912,
         "ma120": 5606,
         "ma200": 5940,
+        "ma_gap_pct": 17.72,
         "dd_20d": -15.96,
         "swing_low": 7680,
         "stop_dist_pct": 12.13,
@@ -5872,6 +6429,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5892,10 +6451,11 @@
         "ma60": 69592,
         "ma120": 72725,
         "ma200": 106938,
+        "ma_gap_pct": 13.73,
         "dd_20d": -7.16,
         "swing_low": 75300,
         "stop_dist_pct": 20.4,
-        "vol_ratio": 0.73,
+        "vol_ratio": 0.75,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -5905,6 +6465,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5925,10 +6487,11 @@
         "ma60": 37852,
         "ma120": 37144,
         "ma200": 46825,
+        "ma_gap_pct": 11.01,
         "dd_20d": -8.79,
         "swing_low": 39000,
         "stop_dist_pct": 20.08,
-        "vol_ratio": 0.34,
+        "vol_ratio": 0.35,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -5938,6 +6501,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5958,10 +6523,11 @@
         "ma60": 13110,
         "ma120": 13042,
         "ma200": 15356,
+        "ma_gap_pct": 2.44,
         "dd_20d": -10.89,
         "swing_low": 13460,
         "stop_dist_pct": 6.53,
-        "vol_ratio": 0.42,
+        "vol_ratio": 0.43,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -5971,6 +6537,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -5991,10 +6559,11 @@
         "ma60": 89045,
         "ma120": 89039,
         "ma200": 99390,
+        "ma_gap_pct": 6.85,
         "dd_20d": -10.14,
         "swing_low": 88600,
         "stop_dist_pct": 16.73,
-        "vol_ratio": 0.5,
+        "vol_ratio": 0.51,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -6004,6 +6573,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -6024,10 +6595,11 @@
         "ma60": 97953,
         "ma120": 106630,
         "ma200": 130590,
+        "ma_gap_pct": 9.75,
         "dd_20d": -5.15,
         "swing_low": 88400,
         "stop_dist_pct": 22.66,
-        "vol_ratio": 1.22,
+        "vol_ratio": 1.33,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -6037,6 +6609,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -6057,6 +6631,7 @@
         "ma60": 17388,
         "ma120": 18601,
         "ma200": 25878,
+        "ma_gap_pct": 4.22,
         "dd_20d": -14.41,
         "swing_low": 16810,
         "stop_dist_pct": 9.28,
@@ -6070,6 +6645,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -6090,6 +6667,7 @@
         "ma60": 175643,
         "ma120": 169376,
         "ma200": 190044,
+        "ma_gap_pct": 2.39,
         "dd_20d": -5.03,
         "swing_low": 169500,
         "stop_dist_pct": 7.53,
@@ -6103,6 +6681,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -6123,10 +6703,11 @@
         "ma60": 2796,
         "ma120": 2872,
         "ma200": 3404,
+        "ma_gap_pct": 7.7,
         "dd_20d": -16.73,
         "swing_low": 2990,
         "stop_dist_pct": 2.29,
-        "vol_ratio": 0.21,
+        "vol_ratio": 0.22,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -6136,6 +6717,8 @@
         },
         "score": 3,
         "stage": "pullback",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -6156,6 +6739,7 @@
         "ma60": 14511,
         "ma120": 13465,
         "ma200": 14185,
+        "ma_gap_pct": 0.33,
         "dd_20d": -15.43,
         "swing_low": 13600,
         "stop_dist_pct": 8.11,
@@ -6169,72 +6753,8 @@
         },
         "score": 3,
         "stage": "pullback",
-        "breakdown_reasons": [],
-        "last_date": "2026-12-18"
-      },
-      {
-        "ticker": "218410.KQ",
-        "code": "218410",
-        "name": "RFHIC",
-        "sector": "보안·광통신",
-        "market": "KR",
-        "price": 81200,
-        "ret_1d": 1.5,
-        "ret_1m": 45.0,
-        "ret_3m": 54.08,
-        "rs_1m": 35.93,
-        "rs_3m": 62.54,
-        "ma20": 68975,
-        "ma50": 57680,
-        "ma60": 57950,
-        "ma120": 53907,
-        "ma200": 66772,
-        "dd_20d": -1.34,
-        "swing_low": 63100,
-        "stop_dist_pct": 22.29,
-        "vol_ratio": 0.31,
-        "checks": {
-          "c1_trend": true,
-          "c2_rs": true,
-          "c3_vol_dry": false,
-          "c4_low_hold": true,
-          "c5_rebound": false
-        },
-        "score": 3,
-        "stage": "leader",
-        "breakdown_reasons": [],
-        "last_date": "2026-12-18"
-      },
-      {
-        "ticker": "047560.KQ",
-        "code": "047560",
-        "name": "이스트소프트",
-        "sector": "보안·광통신",
-        "market": "KR",
-        "price": 8970,
-        "ret_1d": 3.22,
-        "ret_1m": 39.5,
-        "ret_3m": 16.19,
-        "rs_1m": 30.43,
-        "rs_3m": 24.65,
-        "ma20": 7900,
-        "ma50": 7034,
-        "ma60": 7147,
-        "ma120": 7470,
-        "ma200": 9510,
-        "dd_20d": -18.45,
-        "swing_low": 6980,
-        "stop_dist_pct": 22.19,
-        "vol_ratio": 0.66,
-        "checks": {
-          "c1_trend": true,
-          "c2_rs": true,
-          "c3_vol_dry": false,
-          "c4_low_hold": true,
-          "c5_rebound": false
-        },
-        "score": 3,
-        "stage": "leader",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -6255,10 +6775,47 @@
         "ma60": 68981,
         "ma120": 69991,
         "ma200": 81768,
+        "ma_gap_pct": 9.75,
         "dd_20d": -0.49,
         "swing_low": 65500,
         "stop_dist_pct": 19.33,
-        "vol_ratio": 1.15,
+        "vol_ratio": 1.36,
+        "checks": {
+          "c1_trend": true,
+          "c2_rs": true,
+          "c3_vol_dry": false,
+          "c4_low_hold": true,
+          "c5_rebound": true
+        },
+        "score": 4,
+        "stage": "leader",
+        "is_undercut": false,
+        "undercut_label": "",
+        "breakdown_reasons": [],
+        "last_date": "2026-12-18"
+      },
+      {
+        "ticker": "218410.KQ",
+        "code": "218410",
+        "name": "RFHIC",
+        "sector": "보안·광통신",
+        "market": "KR",
+        "price": 81200,
+        "ret_1d": 1.5,
+        "ret_1m": 45.0,
+        "ret_3m": 54.08,
+        "rs_1m": 35.93,
+        "rs_3m": 62.54,
+        "ma20": 68975,
+        "ma50": 57680,
+        "ma60": 57950,
+        "ma120": 53907,
+        "ma200": 66772,
+        "ma_gap_pct": 17.72,
+        "dd_20d": -1.34,
+        "swing_low": 63100,
+        "stop_dist_pct": 22.29,
+        "vol_ratio": 0.32,
         "checks": {
           "c1_trend": true,
           "c2_rs": true,
@@ -6268,6 +6825,44 @@
         },
         "score": 3,
         "stage": "leader",
+        "is_undercut": false,
+        "undercut_label": "",
+        "breakdown_reasons": [],
+        "last_date": "2026-12-18"
+      },
+      {
+        "ticker": "047560.KQ",
+        "code": "047560",
+        "name": "이스트소프트",
+        "sector": "보안·광통신",
+        "market": "KR",
+        "price": 8970,
+        "ret_1d": 3.22,
+        "ret_1m": 39.5,
+        "ret_3m": 16.19,
+        "rs_1m": 30.43,
+        "rs_3m": 24.65,
+        "ma20": 7900,
+        "ma50": 7034,
+        "ma60": 7147,
+        "ma120": 7470,
+        "ma200": 9510,
+        "ma_gap_pct": 13.54,
+        "dd_20d": -18.45,
+        "swing_low": 6980,
+        "stop_dist_pct": 22.19,
+        "vol_ratio": 0.67,
+        "checks": {
+          "c1_trend": true,
+          "c2_rs": true,
+          "c3_vol_dry": false,
+          "c4_low_hold": true,
+          "c5_rebound": false
+        },
+        "score": 3,
+        "stage": "leader",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -6288,6 +6883,7 @@
         "ma60": 127550,
         "ma120": 123732,
         "ma200": 118790,
+        "ma_gap_pct": 0.06,
         "dd_20d": -7.66,
         "swing_low": 121100,
         "stop_dist_pct": 4.27,
@@ -6301,6 +6897,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6323,6 +6921,7 @@
         "ma60": 55853,
         "ma120": 71907,
         "ma200": 92724,
+        "ma_gap_pct": 9.41,
         "dd_20d": -2.75,
         "swing_low": 47300,
         "stop_dist_pct": 10.75,
@@ -6336,6 +6935,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6358,6 +6959,7 @@
         "ma60": 1098517,
         "ma120": 1262275,
         "ma200": 1156095,
+        "ma_gap_pct": 6.55,
         "dd_20d": -11.5,
         "swing_low": 915000,
         "stop_dist_pct": 6.35,
@@ -6371,6 +6973,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6393,6 +6997,7 @@
         "ma60": 16861,
         "ma120": 19243,
         "ma200": 22981,
+        "ma_gap_pct": 3.51,
         "dd_20d": -5.29,
         "swing_low": 14855,
         "stop_dist_pct": 6.69,
@@ -6406,6 +7011,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6428,6 +7035,7 @@
         "ma60": 7547,
         "ma120": 9342,
         "ma200": 12379,
+        "ma_gap_pct": 6.08,
         "dd_20d": -3.42,
         "swing_low": 6440,
         "stop_dist_pct": 8.65,
@@ -6441,6 +7049,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6463,6 +7073,7 @@
         "ma60": 38654,
         "ma120": 38034,
         "ma200": 44162,
+        "ma_gap_pct": 5.81,
         "dd_20d": -3.79,
         "swing_low": 35450,
         "stop_dist_pct": 6.96,
@@ -6476,6 +7087,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6498,6 +7111,7 @@
         "ma60": 56738,
         "ma120": 67674,
         "ma200": 82744,
+        "ma_gap_pct": 6.57,
         "dd_20d": -9.84,
         "swing_low": 47700,
         "stop_dist_pct": 5.36,
@@ -6511,6 +7125,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6533,6 +7149,7 @@
         "ma60": 15546,
         "ma120": 19333,
         "ma200": 28079,
+        "ma_gap_pct": 4.43,
         "dd_20d": -5.01,
         "swing_low": 12610,
         "stop_dist_pct": 7.69,
@@ -6546,6 +7163,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6568,6 +7187,7 @@
         "ma60": 304075,
         "ma120": 393768,
         "ma200": 473303,
+        "ma_gap_pct": 6.64,
         "dd_20d": -2.48,
         "swing_low": 255500,
         "stop_dist_pct": 7.09,
@@ -6581,6 +7201,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6603,6 +7225,7 @@
         "ma60": 13024,
         "ma120": 14928,
         "ma200": 18650,
+        "ma_gap_pct": 5.04,
         "dd_20d": -2.22,
         "swing_low": 12150,
         "stop_dist_pct": 5.08,
@@ -6616,6 +7239,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6638,6 +7263,7 @@
         "ma60": 88768,
         "ma120": 100543,
         "ma200": 121507,
+        "ma_gap_pct": 6.15,
         "dd_20d": -5.16,
         "swing_low": 77800,
         "stop_dist_pct": 3.83,
@@ -6651,6 +7277,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6673,6 +7301,7 @@
         "ma60": 862651,
         "ma120": 1055563,
         "ma200": 1205060,
+        "ma_gap_pct": 8.75,
         "dd_20d": -13.86,
         "swing_low": 600000,
         "stop_dist_pct": 10.58,
@@ -6686,6 +7315,8 @@
         },
         "score": 4,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6708,6 +7339,7 @@
         "ma60": 76832,
         "ma120": 68951,
         "ma200": 77116,
+        "ma_gap_pct": -2.1,
         "dd_20d": -24.1,
         "swing_low": 67000,
         "stop_dist_pct": 11.73,
@@ -6721,6 +7353,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6743,6 +7377,7 @@
         "ma60": 9324,
         "ma120": 8507,
         "ma200": 12244,
+        "ma_gap_pct": -2.77,
         "dd_20d": -19.62,
         "swing_low": 9450,
         "stop_dist_pct": 3.47,
@@ -6756,43 +7391,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈"
-        ],
-        "last_date": "2026-12-18"
-      },
-      {
-        "ticker": "271560.KS",
-        "code": "271560",
-        "name": "오리온",
-        "sector": "K뷰티·소비",
-        "market": "KR",
-        "price": 115900,
-        "ret_1d": -0.6,
-        "ret_1m": -2.03,
-        "ret_3m": 4.04,
-        "rs_1m": -2.28,
-        "rs_3m": 27.37,
-        "ma20": 116250,
-        "ma50": 114310,
-        "ma60": 113243,
-        "ma120": 120779,
-        "ma200": 124874,
-        "dd_20d": -5.0,
-        "swing_low": 110900,
-        "stop_dist_pct": 4.31,
-        "vol_ratio": 1.66,
-        "checks": {
-          "c1_trend": false,
-          "c2_rs": true,
-          "c3_vol_dry": true,
-          "c4_low_hold": true,
-          "c5_rebound": false
-        },
-        "score": 3,
-        "stage": "breakdown",
-        "breakdown_reasons": [
-          "20일선 이탈"
+          "20일선 이탈 (-2.8%)"
         ],
         "last_date": "2026-12-18"
       },
@@ -6813,6 +7415,7 @@
         "ma60": 452133,
         "ma120": 439000,
         "ma200": 455515,
+        "ma_gap_pct": -1.73,
         "dd_20d": -11.85,
         "swing_low": 432000,
         "stop_dist_pct": 6.29,
@@ -6826,8 +7429,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈"
+          "20일선 이탈 (-1.7%)"
         ],
         "last_date": "2026-12-18"
       },
@@ -6848,10 +7453,11 @@
         "ma60": 15490,
         "ma120": 15952,
         "ma200": 15088,
+        "ma_gap_pct": -2.78,
         "dd_20d": -16.94,
         "swing_low": 16360,
         "stop_dist_pct": 2.73,
-        "vol_ratio": 0.31,
+        "vol_ratio": 0.32,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -6861,8 +7467,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈"
+          "20일선 이탈 (-2.8%)"
         ],
         "last_date": "2026-12-18"
       },
@@ -6883,6 +7491,7 @@
         "ma60": 296867,
         "ma120": 338689,
         "ma200": 352891,
+        "ma_gap_pct": -4.7,
         "dd_20d": -14.71,
         "swing_low": 278500,
         "stop_dist_pct": 1.94,
@@ -6896,6 +7505,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6918,6 +7529,7 @@
         "ma60": 494108,
         "ma120": 487062,
         "ma200": 502260,
+        "ma_gap_pct": 2.5,
         "dd_20d": -5.43,
         "swing_low": 448500,
         "stop_dist_pct": 4.57,
@@ -6931,6 +7543,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6953,6 +7567,7 @@
         "ma60": 153733,
         "ma120": 169069,
         "ma200": 184564,
+        "ma_gap_pct": 12.66,
         "dd_20d": -7.82,
         "swing_low": 125500,
         "stop_dist_pct": 11.24,
@@ -6966,6 +7581,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -6988,6 +7605,7 @@
         "ma60": 296767,
         "ma120": 333088,
         "ma200": 342618,
+        "ma_gap_pct": 4.26,
         "dd_20d": -6.49,
         "swing_low": 287000,
         "stop_dist_pct": 2.88,
@@ -7001,6 +7619,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7023,6 +7643,7 @@
         "ma60": 31904,
         "ma120": 39329,
         "ma200": 47140,
+        "ma_gap_pct": 13.93,
         "dd_20d": -5.23,
         "swing_low": 25900,
         "stop_dist_pct": 13.38,
@@ -7036,6 +7657,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7058,6 +7681,7 @@
         "ma60": 21857,
         "ma120": 25246,
         "ma200": 31376,
+        "ma_gap_pct": 3.94,
         "dd_20d": -16.26,
         "swing_low": 20400,
         "stop_dist_pct": 0.97,
@@ -7071,6 +7695,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7093,6 +7719,7 @@
         "ma60": 258642,
         "ma120": 306991,
         "ma200": 345789,
+        "ma_gap_pct": 3.81,
         "dd_20d": -4.9,
         "swing_low": 246000,
         "stop_dist_pct": 2.57,
@@ -7106,6 +7733,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7128,6 +7757,7 @@
         "ma60": 101965,
         "ma120": 118186,
         "ma200": 134413,
+        "ma_gap_pct": -0.68,
         "dd_20d": -6.32,
         "swing_low": 96000,
         "stop_dist_pct": 0.31,
@@ -7141,6 +7771,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7163,6 +7795,7 @@
         "ma60": 39158,
         "ma120": 42389,
         "ma200": 47968,
+        "ma_gap_pct": 4.15,
         "dd_20d": -2.91,
         "swing_low": 35150,
         "stop_dist_pct": 4.22,
@@ -7176,6 +7809,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7198,6 +7833,7 @@
         "ma60": 10034,
         "ma120": 12107,
         "ma200": 16489,
+        "ma_gap_pct": 8.55,
         "dd_20d": -4.23,
         "swing_low": 8710,
         "stop_dist_pct": 10.57,
@@ -7211,6 +7847,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7233,10 +7871,11 @@
         "ma60": 27159,
         "ma120": 28884,
         "ma200": 36622,
+        "ma_gap_pct": 4.77,
         "dd_20d": -3.42,
         "swing_low": 25650,
         "stop_dist_pct": 4.47,
-        "vol_ratio": 0.92,
+        "vol_ratio": 0.98,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -7246,6 +7885,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7268,6 +7909,7 @@
         "ma60": 1410,
         "ma120": 1397,
         "ma200": 4170,
+        "ma_gap_pct": -0.04,
         "dd_20d": -18.03,
         "swing_low": 1260,
         "stop_dist_pct": 2.1,
@@ -7281,6 +7923,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7303,6 +7947,7 @@
         "ma60": 289817,
         "ma120": 348552,
         "ma200": 432489,
+        "ma_gap_pct": 0.91,
         "dd_20d": -7.94,
         "swing_low": 261000,
         "stop_dist_pct": 4.22,
@@ -7316,6 +7961,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7338,6 +7985,7 @@
         "ma60": 1323541,
         "ma120": 1552392,
         "ma200": 1530556,
+        "ma_gap_pct": 2.64,
         "dd_20d": -14.4,
         "swing_low": 1185000,
         "stop_dist_pct": 3.27,
@@ -7351,6 +7999,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7373,10 +8023,11 @@
         "ma60": 9984,
         "ma120": 10802,
         "ma200": 13235,
+        "ma_gap_pct": 3.96,
         "dd_20d": -15.69,
         "swing_low": 9350,
         "stop_dist_pct": 5.17,
-        "vol_ratio": 1.01,
+        "vol_ratio": 1.02,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -7386,6 +8037,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7408,6 +8061,7 @@
         "ma60": 58078,
         "ma120": 65630,
         "ma200": 76210,
+        "ma_gap_pct": 2.74,
         "dd_20d": -6.6,
         "swing_low": 43400,
         "stop_dist_pct": 17.18,
@@ -7421,6 +8075,8 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7443,6 +8099,7 @@
         "ma60": 84775,
         "ma120": 79930,
         "ma200": 83554,
+        "ma_gap_pct": -7.62,
         "dd_20d": -17.95,
         "swing_low": 85800,
         "stop_dist_pct": 0.69,
@@ -7456,8 +8113,10 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈"
+          "20일선 이탈 (-7.6%)"
         ],
         "last_date": "2026-12-18"
       },
@@ -7478,10 +8137,11 @@
         "ma60": 205203,
         "ma120": 237927,
         "ma200": 253418,
+        "ma_gap_pct": 1.4,
         "dd_20d": -8.75,
         "swing_low": 168250,
         "stop_dist_pct": 7.76,
-        "vol_ratio": 1.31,
+        "vol_ratio": 1.47,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -7491,6 +8151,46 @@
         },
         "score": 3,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
+        "breakdown_reasons": [
+          "60일선 붕괴"
+        ],
+        "last_date": "2026-12-18"
+      },
+      {
+        "ticker": "462350.KQ",
+        "code": "462350",
+        "name": "이노스페이스",
+        "sector": "방산·우주",
+        "market": "KR",
+        "price": 5050,
+        "ret_1d": 3.91,
+        "ret_1m": -12.93,
+        "ret_3m": -18.15,
+        "rs_1m": -22.0,
+        "rs_3m": -9.69,
+        "ma20": 5382,
+        "ma50": 5297,
+        "ma60": 5495,
+        "ma120": 6057,
+        "ma200": 8709,
+        "ma_gap_pct": -6.17,
+        "dd_20d": -33.02,
+        "swing_low": 4685,
+        "stop_dist_pct": 7.23,
+        "vol_ratio": 1.28,
+        "checks": {
+          "c1_trend": false,
+          "c2_rs": false,
+          "c3_vol_dry": true,
+          "c4_low_hold": true,
+          "c5_rebound": true
+        },
+        "score": 3,
+        "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7513,10 +8213,11 @@
         "ma60": 431300,
         "ma120": 441912,
         "ma200": 531975,
+        "ma_gap_pct": -0.99,
         "dd_20d": -14.72,
         "swing_low": 490500,
         "stop_dist_pct": 6.93,
-        "vol_ratio": 1.03,
+        "vol_ratio": 1.11,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -7526,8 +8227,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈"
+          "20일선 이탈 (-1.0%)"
         ],
         "last_date": "2026-12-18"
       },
@@ -7548,6 +8251,7 @@
         "ma60": 82493,
         "ma120": 82756,
         "ma200": 88275,
+        "ma_gap_pct": -4.21,
         "dd_20d": -14.73,
         "swing_low": 88200,
         "stop_dist_pct": -2.92,
@@ -7561,8 +8265,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈",
+          "20일선 이탈 (-4.2%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-18"
@@ -7584,6 +8290,7 @@
         "ma60": 518650,
         "ma120": 553464,
         "ma200": 520126,
+        "ma_gap_pct": -1.03,
         "dd_20d": -14.22,
         "swing_low": 424500,
         "stop_dist_pct": 20.06,
@@ -7597,8 +8304,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈"
+          "20일선 이탈 (-1.0%)"
         ],
         "last_date": "2026-12-18"
       },
@@ -7619,6 +8328,7 @@
         "ma60": 247690,
         "ma120": 226240,
         "ma200": 187069,
+        "ma_gap_pct": -1.53,
         "dd_20d": -16.84,
         "swing_low": 247000,
         "stop_dist_pct": -4.22,
@@ -7632,6 +8342,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -7655,6 +8367,7 @@
         "ma60": 1378010,
         "ma120": 1421405,
         "ma200": 1447613,
+        "ma_gap_pct": 0.65,
         "dd_20d": -9.41,
         "swing_low": 1281000,
         "stop_dist_pct": 6.97,
@@ -7668,6 +8381,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7690,6 +8405,7 @@
         "ma60": 584633,
         "ma120": 614417,
         "ma200": 578712,
+        "ma_gap_pct": 4.82,
         "dd_20d": -2.9,
         "swing_low": 558000,
         "stop_dist_pct": 2.11,
@@ -7703,6 +8419,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7725,6 +8443,7 @@
         "ma60": 25072,
         "ma120": 30777,
         "ma200": 44027,
+        "ma_gap_pct": 0.77,
         "dd_20d": -14.92,
         "swing_low": 24450,
         "stop_dist_pct": -2.09,
@@ -7738,6 +8457,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -7761,6 +8482,7 @@
         "ma60": 58009,
         "ma120": 64770,
         "ma200": 78629,
+        "ma_gap_pct": 0.23,
         "dd_20d": -9.95,
         "swing_low": 53600,
         "stop_dist_pct": 4.46,
@@ -7774,6 +8496,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7796,6 +8520,7 @@
         "ma60": 8151,
         "ma120": 8676,
         "ma200": 9717,
+        "ma_gap_pct": 3.15,
         "dd_20d": -2.57,
         "swing_low": 7540,
         "stop_dist_pct": 5.4,
@@ -7809,6 +8534,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7831,6 +8558,7 @@
         "ma60": 146810,
         "ma120": 179617,
         "ma200": 211344,
+        "ma_gap_pct": 6.04,
         "dd_20d": -10.21,
         "swing_low": 106500,
         "stop_dist_pct": 26.6,
@@ -7844,6 +8572,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7866,6 +8596,7 @@
         "ma60": 135813,
         "ma120": 133598,
         "ma200": 130331,
+        "ma_gap_pct": -3.15,
         "dd_20d": -10.34,
         "swing_low": 139400,
         "stop_dist_pct": -1.75,
@@ -7879,8 +8610,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈",
+          "20일선 이탈 (-3.1%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-18"
@@ -7902,6 +8635,7 @@
         "ma60": 42412,
         "ma120": 43248,
         "ma200": 49975,
+        "ma_gap_pct": -4.49,
         "dd_20d": -14.0,
         "swing_low": 45900,
         "stop_dist_pct": -0.33,
@@ -7915,8 +8649,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈",
+          "20일선 이탈 (-4.5%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-18"
@@ -7938,6 +8674,7 @@
         "ma60": 14222,
         "ma120": 16968,
         "ma200": 23825,
+        "ma_gap_pct": 10.01,
         "dd_20d": -5.67,
         "swing_low": 11170,
         "stop_dist_pct": 21.06,
@@ -7951,6 +8688,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -7973,6 +8712,7 @@
         "ma60": 168030,
         "ma120": 177588,
         "ma200": 212441,
+        "ma_gap_pct": -5.32,
         "dd_20d": -13.37,
         "swing_low": 166100,
         "stop_dist_pct": 2.18,
@@ -7986,8 +8726,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈"
+          "20일선 이탈 (-5.3%)"
         ],
         "last_date": "2026-12-18"
       },
@@ -8008,6 +8750,7 @@
         "ma60": 195275,
         "ma120": 200744,
         "ma200": 203845,
+        "ma_gap_pct": 1.18,
         "dd_20d": -7.14,
         "swing_low": 188100,
         "stop_dist_pct": 3.54,
@@ -8021,6 +8764,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8043,6 +8788,7 @@
         "ma60": 174748,
         "ma120": 171975,
         "ma200": 168162,
+        "ma_gap_pct": 1.53,
         "dd_20d": -5.49,
         "swing_low": 160100,
         "stop_dist_pct": 4.07,
@@ -8056,6 +8802,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8078,6 +8826,7 @@
         "ma60": 24252,
         "ma120": 27002,
         "ma200": 28533,
+        "ma_gap_pct": 3.44,
         "dd_20d": -10.88,
         "swing_low": 20500,
         "stop_dist_pct": 12.21,
@@ -8091,6 +8840,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8113,6 +8864,7 @@
         "ma60": 105128,
         "ma120": 108109,
         "ma200": 109879,
+        "ma_gap_pct": 4.11,
         "dd_20d": -10.82,
         "swing_low": 78500,
         "stop_dist_pct": 7.54,
@@ -8126,6 +8878,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8148,6 +8902,7 @@
         "ma60": 377717,
         "ma120": 384633,
         "ma200": 381070,
+        "ma_gap_pct": -3.41,
         "dd_20d": -7.54,
         "swing_low": 339500,
         "stop_dist_pct": -0.74,
@@ -8161,6 +8916,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -8184,6 +8941,7 @@
         "ma60": 192745,
         "ma120": 206666,
         "ma200": 247356,
+        "ma_gap_pct": 6.58,
         "dd_20d": -5.98,
         "swing_low": 153000,
         "stop_dist_pct": 13.95,
@@ -8197,6 +8955,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8219,10 +8979,11 @@
         "ma60": 19997,
         "ma120": 19789,
         "ma200": 23761,
+        "ma_gap_pct": -5.82,
         "dd_20d": -13.36,
         "swing_low": 20100,
         "stop_dist_pct": 0.0,
-        "vol_ratio": 0.6,
+        "vol_ratio": 0.65,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -8232,8 +8993,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈",
+          "20일선 이탈 (-5.8%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-18"
@@ -8255,6 +9018,7 @@
         "ma60": 88388,
         "ma120": 97859,
         "ma200": 121093,
+        "ma_gap_pct": 11.16,
         "dd_20d": -5.3,
         "swing_low": 71500,
         "stop_dist_pct": 11.07,
@@ -8268,6 +9032,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8290,6 +9056,7 @@
         "ma60": 31330,
         "ma120": 33710,
         "ma200": 38454,
+        "ma_gap_pct": -4.74,
         "dd_20d": -9.44,
         "swing_low": 30150,
         "stop_dist_pct": -3.08,
@@ -8303,6 +9070,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -8326,6 +9095,7 @@
         "ma60": 16694,
         "ma120": 20964,
         "ma200": 28352,
+        "ma_gap_pct": 2.09,
         "dd_20d": -10.13,
         "swing_low": 15020,
         "stop_dist_pct": 1.57,
@@ -8339,6 +9109,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8361,10 +9133,11 @@
         "ma60": 60985,
         "ma120": 64037,
         "ma200": 76220,
+        "ma_gap_pct": -1.26,
         "dd_20d": -11.97,
         "swing_low": 58500,
         "stop_dist_pct": 5.34,
-        "vol_ratio": 1.26,
+        "vol_ratio": 1.3,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -8374,8 +9147,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈"
+          "20일선 이탈 (-1.3%)"
         ],
         "last_date": "2026-12-18"
       },
@@ -8396,6 +9171,7 @@
         "ma60": 4893,
         "ma120": 5404,
         "ma200": 7124,
+        "ma_gap_pct": 0.01,
         "dd_20d": -12.1,
         "swing_low": 4215,
         "stop_dist_pct": 1.63,
@@ -8409,6 +9185,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8431,6 +9209,7 @@
         "ma60": 120873,
         "ma120": 124647,
         "ma200": 120743,
+        "ma_gap_pct": -7.29,
         "dd_20d": -15.04,
         "swing_low": 115600,
         "stop_dist_pct": -5.47,
@@ -8444,6 +9223,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -8467,10 +9248,11 @@
         "ma60": 110173,
         "ma120": 108277,
         "ma200": 95536,
+        "ma_gap_pct": -2.71,
         "dd_20d": -14.17,
         "swing_low": 110100,
         "stop_dist_pct": 5.33,
-        "vol_ratio": 0.86,
+        "vol_ratio": 0.9,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -8480,8 +9262,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈"
+          "20일선 이탈 (-2.7%)"
         ],
         "last_date": "2026-12-18"
       },
@@ -8502,10 +9286,11 @@
         "ma60": 25962,
         "ma120": 32790,
         "ma200": 40282,
+        "ma_gap_pct": 9.92,
         "dd_20d": -6.24,
         "swing_low": 21450,
         "stop_dist_pct": 16.05,
-        "vol_ratio": 0.59,
+        "vol_ratio": 0.65,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -8515,6 +9300,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8537,10 +9324,11 @@
         "ma60": 30432,
         "ma120": 35676,
         "ma200": 37168,
+        "ma_gap_pct": 0.17,
         "dd_20d": -10.96,
         "swing_low": 27700,
         "stop_dist_pct": 6.58,
-        "vol_ratio": 0.52,
+        "vol_ratio": 0.56,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -8550,6 +9338,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8572,6 +9362,7 @@
         "ma60": 75330,
         "ma120": 80025,
         "ma200": 104685,
+        "ma_gap_pct": 0.9,
         "dd_20d": -7.1,
         "swing_low": 67600,
         "stop_dist_pct": 6.11,
@@ -8585,6 +9376,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8607,6 +9400,7 @@
         "ma60": 88895,
         "ma120": 93982,
         "ma200": 105812,
+        "ma_gap_pct": 2.97,
         "dd_20d": -11.7,
         "swing_low": 72500,
         "stop_dist_pct": 6.69,
@@ -8620,6 +9414,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8642,6 +9438,7 @@
         "ma60": 86623,
         "ma120": 94731,
         "ma200": 117694,
+        "ma_gap_pct": -0.18,
         "dd_20d": -11.65,
         "swing_low": 67700,
         "stop_dist_pct": 7.01,
@@ -8655,6 +9452,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8677,10 +9476,11 @@
         "ma60": 3958,
         "ma120": 4559,
         "ma200": 5665,
+        "ma_gap_pct": 5.59,
         "dd_20d": -5.95,
         "swing_low": 3660,
         "stop_dist_pct": 5.55,
-        "vol_ratio": 0.25,
+        "vol_ratio": 0.26,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -8690,6 +9490,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8712,6 +9514,7 @@
         "ma60": 471683,
         "ma120": 598067,
         "ma200": 686246,
+        "ma_gap_pct": -6.29,
         "dd_20d": -21.77,
         "swing_low": 403500,
         "stop_dist_pct": -3.46,
@@ -8725,6 +9528,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -8748,10 +9553,11 @@
         "ma60": 39019,
         "ma120": 41076,
         "ma200": 46381,
+        "ma_gap_pct": 1.6,
         "dd_20d": -8.89,
         "swing_low": 32800,
         "stop_dist_pct": 7.21,
-        "vol_ratio": 0.92,
+        "vol_ratio": 0.99,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -8761,6 +9567,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8783,10 +9591,11 @@
         "ma60": 40116,
         "ma120": 43082,
         "ma200": 48129,
+        "ma_gap_pct": 0.38,
         "dd_20d": -9.77,
         "swing_low": 37750,
         "stop_dist_pct": 2.71,
-        "vol_ratio": 0.5,
+        "vol_ratio": 0.58,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -8796,6 +9605,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8818,6 +9629,7 @@
         "ma60": 5211,
         "ma120": 5114,
         "ma200": 6070,
+        "ma_gap_pct": 5.29,
         "dd_20d": -7.85,
         "swing_low": 3940,
         "stop_dist_pct": 10.56,
@@ -8831,6 +9643,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8853,6 +9667,7 @@
         "ma60": 24140,
         "ma120": 26140,
         "ma200": 29952,
+        "ma_gap_pct": 9.15,
         "dd_20d": -3.1,
         "swing_low": 20250,
         "stop_dist_pct": 7.53,
@@ -8866,6 +9681,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8888,10 +9705,11 @@
         "ma60": 46405,
         "ma120": 45522,
         "ma200": 47291,
+        "ma_gap_pct": 4.59,
         "dd_20d": -6.2,
         "swing_low": 38500,
         "stop_dist_pct": 10.67,
-        "vol_ratio": 1.08,
+        "vol_ratio": 1.16,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -8901,6 +9719,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8923,6 +9743,7 @@
         "ma60": 81030,
         "ma120": 113410,
         "ma200": 151457,
+        "ma_gap_pct": 1.46,
         "dd_20d": -11.63,
         "swing_low": 65700,
         "stop_dist_pct": 2.81,
@@ -8936,6 +9757,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -8958,10 +9781,11 @@
         "ma60": 192482,
         "ma120": 218995,
         "ma200": 233762,
+        "ma_gap_pct": -2.18,
         "dd_20d": -7.99,
         "swing_low": 191800,
         "stop_dist_pct": 4.81,
-        "vol_ratio": 0.6,
+        "vol_ratio": 0.66,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -8971,8 +9795,10 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈"
+          "20일선 이탈 (-2.2%)"
         ],
         "last_date": "2026-12-18"
       },
@@ -8993,10 +9819,11 @@
         "ma60": 121563,
         "ma120": 117329,
         "ma200": 105128,
+        "ma_gap_pct": 2.19,
         "dd_20d": -14.39,
         "swing_low": 100800,
         "stop_dist_pct": 7.95,
-        "vol_ratio": 0.78,
+        "vol_ratio": 0.87,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -9006,6 +9833,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9028,10 +9857,11 @@
         "ma60": 32908,
         "ma120": 35809,
         "ma200": 44430,
+        "ma_gap_pct": -3.99,
         "dd_20d": -24.74,
         "swing_low": 27500,
         "stop_dist_pct": 6.78,
-        "vol_ratio": 0.73,
+        "vol_ratio": 0.75,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -9041,6 +9871,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9063,6 +9895,7 @@
         "ma60": 56263,
         "ma120": 62901,
         "ma200": 67903,
+        "ma_gap_pct": 2.29,
         "dd_20d": -4.38,
         "swing_low": 43550,
         "stop_dist_pct": 9.27,
@@ -9076,6 +9909,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9098,10 +9933,11 @@
         "ma60": 43137,
         "ma120": 48737,
         "ma200": 63880,
+        "ma_gap_pct": 7.95,
         "dd_20d": -5.08,
         "swing_low": 35200,
         "stop_dist_pct": 12.33,
-        "vol_ratio": 0.89,
+        "vol_ratio": 0.93,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -9111,6 +9947,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9133,10 +9971,11 @@
         "ma60": 178868,
         "ma120": 176669,
         "ma200": 157062,
+        "ma_gap_pct": 0.38,
         "dd_20d": -14.63,
         "swing_low": 136900,
         "stop_dist_pct": 9.76,
-        "vol_ratio": 0.94,
+        "vol_ratio": 0.95,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -9146,41 +9985,8 @@
         },
         "score": 2,
         "stage": "breakdown",
-        "breakdown_reasons": [
-          "60일선 붕괴"
-        ],
-        "last_date": "2026-12-18"
-      },
-      {
-        "ticker": "462350.KQ",
-        "code": "462350",
-        "name": "이노스페이스",
-        "sector": "방산·우주",
-        "market": "KR",
-        "price": 5050,
-        "ret_1d": 3.91,
-        "ret_1m": -12.93,
-        "ret_3m": -18.15,
-        "rs_1m": -22.0,
-        "rs_3m": -9.69,
-        "ma20": 5382,
-        "ma50": 5297,
-        "ma60": 5495,
-        "ma120": 6057,
-        "ma200": 8709,
-        "dd_20d": -33.02,
-        "swing_low": 4685,
-        "stop_dist_pct": 7.23,
-        "vol_ratio": 1.24,
-        "checks": {
-          "c1_trend": false,
-          "c2_rs": false,
-          "c3_vol_dry": true,
-          "c4_low_hold": true,
-          "c5_rebound": false
-        },
-        "score": 2,
-        "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9203,10 +10009,11 @@
         "ma60": 31417,
         "ma120": 33907,
         "ma200": 40937,
+        "ma_gap_pct": -1.24,
         "dd_20d": -11.09,
         "swing_low": 26850,
         "stop_dist_pct": 2.89,
-        "vol_ratio": 0.83,
+        "vol_ratio": 0.99,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -9216,6 +10023,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9238,6 +10047,7 @@
         "ma60": 15176,
         "ma120": 18331,
         "ma200": 28070,
+        "ma_gap_pct": -21.96,
         "dd_20d": -42.25,
         "swing_low": 6640,
         "stop_dist_pct": 1.04,
@@ -9251,6 +10061,8 @@
         },
         "score": 2,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9273,6 +10085,7 @@
         "ma60": 201802,
         "ma120": 192878,
         "ma200": 190399,
+        "ma_gap_pct": -2.62,
         "dd_20d": -7.03,
         "swing_low": 213000,
         "stop_dist_pct": -0.71,
@@ -9286,8 +10099,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈",
+          "20일선 이탈 (-2.6%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-18"
@@ -9309,6 +10124,7 @@
         "ma60": 24064,
         "ma120": 26041,
         "ma200": 28607,
+        "ma_gap_pct": -1.48,
         "dd_20d": -9.06,
         "swing_low": 23750,
         "stop_dist_pct": -0.64,
@@ -9322,6 +10138,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -9345,6 +10163,7 @@
         "ma60": 78420,
         "ma120": 77344,
         "ma200": 82282,
+        "ma_gap_pct": -4.97,
         "dd_20d": -11.27,
         "swing_low": 76100,
         "stop_dist_pct": -1.74,
@@ -9358,6 +10177,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -9381,6 +10202,7 @@
         "ma60": 1219033,
         "ma120": 1233986,
         "ma200": 1224396,
+        "ma_gap_pct": -8.51,
         "dd_20d": -15.26,
         "swing_low": 1194000,
         "stop_dist_pct": -4.92,
@@ -9394,6 +10216,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -9417,6 +10241,7 @@
         "ma60": 19279,
         "ma120": 19894,
         "ma200": 20536,
+        "ma_gap_pct": -4.85,
         "dd_20d": -9.8,
         "swing_low": 18670,
         "stop_dist_pct": -5.06,
@@ -9430,6 +10255,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -9453,10 +10280,11 @@
         "ma60": 43838,
         "ma120": 42538,
         "ma200": 46406,
+        "ma_gap_pct": -4.68,
         "dd_20d": -11.96,
         "swing_low": 46100,
         "stop_dist_pct": -0.22,
-        "vol_ratio": 0.25,
+        "vol_ratio": 0.28,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -9466,8 +10294,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈",
+          "20일선 이탈 (-4.7%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-18"
@@ -9489,6 +10319,7 @@
         "ma60": 31580,
         "ma120": 31986,
         "ma200": 31899,
+        "ma_gap_pct": -6.67,
         "dd_20d": -14.6,
         "swing_low": 31000,
         "stop_dist_pct": -7.08,
@@ -9502,6 +10333,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -9525,6 +10358,7 @@
         "ma60": 90719,
         "ma120": 97960,
         "ma200": 96481,
+        "ma_gap_pct": -3.94,
         "dd_20d": -11.66,
         "swing_low": 82300,
         "stop_dist_pct": 0.36,
@@ -9538,6 +10372,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9560,10 +10396,11 @@
         "ma60": 157267,
         "ma120": 142288,
         "ma200": 131304,
+        "ma_gap_pct": 9.11,
         "dd_20d": -11.21,
         "swing_low": 116200,
         "stop_dist_pct": 20.25,
-        "vol_ratio": 1.13,
+        "vol_ratio": 1.17,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -9573,6 +10410,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9595,6 +10434,7 @@
         "ma60": 108022,
         "ma120": 123695,
         "ma200": 142485,
+        "ma_gap_pct": -6.58,
         "dd_20d": -16.68,
         "swing_low": 105000,
         "stop_dist_pct": -8.92,
@@ -9608,6 +10448,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -9631,10 +10473,11 @@
         "ma60": 263383,
         "ma120": 254305,
         "ma200": 266396,
+        "ma_gap_pct": -5.45,
         "dd_20d": -15.19,
         "swing_low": 272000,
         "stop_dist_pct": -1.49,
-        "vol_ratio": 0.64,
+        "vol_ratio": 0.68,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -9644,8 +10487,10 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
-          "20일선 이탈",
+          "20일선 이탈 (-5.5%)",
           "직전 저점 이탈"
         ],
         "last_date": "2026-12-18"
@@ -9667,6 +10512,7 @@
         "ma60": 154136,
         "ma120": 161559,
         "ma200": 157671,
+        "ma_gap_pct": -5.84,
         "dd_20d": -12.7,
         "swing_low": 147000,
         "stop_dist_pct": -6.91,
@@ -9680,6 +10526,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -9703,6 +10551,7 @@
         "ma60": 833533,
         "ma120": 994808,
         "ma200": 966741,
+        "ma_gap_pct": -2.63,
         "dd_20d": -21.06,
         "swing_low": 628000,
         "stop_dist_pct": 11.8,
@@ -9716,6 +10565,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9738,10 +10589,11 @@
         "ma60": 36622,
         "ma120": 40651,
         "ma200": 48803,
+        "ma_gap_pct": 6.12,
         "dd_20d": -8.86,
         "swing_low": 33100,
         "stop_dist_pct": 9.32,
-        "vol_ratio": 0.6,
+        "vol_ratio": 0.61,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -9751,6 +10603,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9773,6 +10627,7 @@
         "ma60": 173952,
         "ma120": 190602,
         "ma200": 201596,
+        "ma_gap_pct": -5.4,
         "dd_20d": -12.82,
         "swing_low": 158900,
         "stop_dist_pct": -5.3,
@@ -9786,6 +10641,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -9809,6 +10666,7 @@
         "ma60": 14018,
         "ma120": 14658,
         "ma200": 17558,
+        "ma_gap_pct": -2.14,
         "dd_20d": -9.04,
         "swing_low": 10980,
         "stop_dist_pct": -1.01,
@@ -9822,6 +10680,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -9845,10 +10705,11 @@
         "ma60": 59869,
         "ma120": 64619,
         "ma200": 81510,
+        "ma_gap_pct": 5.43,
         "dd_20d": -6.17,
         "swing_low": 49600,
         "stop_dist_pct": 9.32,
-        "vol_ratio": 0.61,
+        "vol_ratio": 0.67,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -9858,6 +10719,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9880,6 +10743,7 @@
         "ma60": 7921,
         "ma120": 8383,
         "ma200": 10791,
+        "ma_gap_pct": 3.97,
         "dd_20d": -8.78,
         "swing_low": 5950,
         "stop_dist_pct": 11.85,
@@ -9893,6 +10757,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9915,10 +10781,11 @@
         "ma60": 299375,
         "ma120": 305458,
         "ma200": 349813,
+        "ma_gap_pct": -3.81,
         "dd_20d": -13.85,
         "swing_low": 225500,
         "stop_dist_pct": 5.85,
-        "vol_ratio": 0.43,
+        "vol_ratio": 0.46,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -9928,6 +10795,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9950,10 +10819,11 @@
         "ma60": 90878,
         "ma120": 102863,
         "ma200": 112041,
+        "ma_gap_pct": 6.49,
         "dd_20d": -7.47,
         "swing_low": 67400,
         "stop_dist_pct": 10.85,
-        "vol_ratio": 0.89,
+        "vol_ratio": 0.92,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -9963,6 +10833,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -9985,10 +10857,11 @@
         "ma60": 220833,
         "ma120": 240212,
         "ma200": 251570,
+        "ma_gap_pct": -4.67,
         "dd_20d": -18.5,
         "swing_low": 162000,
         "stop_dist_pct": 7.11,
-        "vol_ratio": 0.42,
+        "vol_ratio": 0.47,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -9998,6 +10871,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -10020,10 +10895,11 @@
         "ma60": 27319,
         "ma120": 31141,
         "ma200": 46564,
+        "ma_gap_pct": -2.26,
         "dd_20d": -14.64,
         "swing_low": 22800,
         "stop_dist_pct": -1.56,
-        "vol_ratio": 1.23,
+        "vol_ratio": 1.71,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -10033,6 +10909,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -10056,10 +10934,11 @@
         "ma60": 39393,
         "ma120": 43087,
         "ma200": 48248,
+        "ma_gap_pct": -2.24,
         "dd_20d": -18.55,
         "swing_low": 32350,
         "stop_dist_pct": 2.41,
-        "vol_ratio": 0.74,
+        "vol_ratio": 0.75,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -10069,6 +10948,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -10091,10 +10972,11 @@
         "ma60": 377600,
         "ma120": 380842,
         "ma200": 412222,
+        "ma_gap_pct": 2.3,
         "dd_20d": -10.66,
         "swing_low": 275500,
         "stop_dist_pct": 11.13,
-        "vol_ratio": 0.64,
+        "vol_ratio": 0.7,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -10104,6 +10986,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -10126,10 +11010,11 @@
         "ma60": 97107,
         "ma120": 127692,
         "ma200": 183888,
+        "ma_gap_pct": 4.11,
         "dd_20d": -18.22,
         "swing_low": 64800,
         "stop_dist_pct": 25.94,
-        "vol_ratio": 1.21,
+        "vol_ratio": 1.24,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -10139,6 +11024,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -10161,10 +11048,11 @@
         "ma60": 263233,
         "ma120": 315675,
         "ma200": 312528,
+        "ma_gap_pct": -11.0,
         "dd_20d": -19.16,
         "swing_low": 238000,
         "stop_dist_pct": -3.48,
-        "vol_ratio": 0.77,
+        "vol_ratio": 0.86,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -10174,6 +11062,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -10197,10 +11087,11 @@
         "ma60": 104850,
         "ma120": 120495,
         "ma200": 127076,
+        "ma_gap_pct": 1.32,
         "dd_20d": -13.56,
         "swing_low": 70600,
         "stop_dist_pct": 9.25,
-        "vol_ratio": 0.54,
+        "vol_ratio": 0.59,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -10210,6 +11101,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -10232,10 +11125,11 @@
         "ma60": 150923,
         "ma120": 154828,
         "ma200": 181125,
+        "ma_gap_pct": -2.38,
         "dd_20d": -17.06,
         "swing_low": 102300,
         "stop_dist_pct": 13.74,
-        "vol_ratio": 0.48,
+        "vol_ratio": 0.57,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -10245,6 +11139,8 @@
         },
         "score": 1,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴"
         ],
@@ -10267,6 +11163,7 @@
         "ma60": 212530,
         "ma120": 235869,
         "ma200": 239121,
+        "ma_gap_pct": -2.52,
         "dd_20d": -15.39,
         "swing_low": 180300,
         "stop_dist_pct": -1.24,
@@ -10280,6 +11177,8 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -10303,6 +11202,7 @@
         "ma60": 762167,
         "ma120": 900675,
         "ma200": 1065235,
+        "ma_gap_pct": -7.2,
         "dd_20d": -19.51,
         "swing_low": 687000,
         "stop_dist_pct": -9.57,
@@ -10316,6 +11216,8 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -10339,10 +11241,11 @@
         "ma60": 9493,
         "ma120": 10431,
         "ma200": 14045,
+        "ma_gap_pct": -4.5,
         "dd_20d": -17.4,
         "swing_low": 8460,
         "stop_dist_pct": -3.05,
-        "vol_ratio": 1.17,
+        "vol_ratio": 1.2,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -10352,6 +11255,8 @@
         },
         "score": 0,
         "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [
           "60일선 붕괴",
           "직전 저점 이탈"
@@ -10375,6 +11280,7 @@
         "ma60": 153848,
         "ma120": 177918,
         "ma200": 191186,
+        "ma_gap_pct": 9.37,
         "dd_20d": -11.44,
         "swing_low": 146800,
         "stop_dist_pct": 5.23,
@@ -10388,6 +11294,8 @@
         },
         "score": 4,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10408,6 +11316,7 @@
         "ma60": 259083,
         "ma120": 286762,
         "ma200": 290045,
+        "ma_gap_pct": 2.57,
         "dd_20d": -8.32,
         "swing_low": 263500,
         "stop_dist_pct": 0.38,
@@ -10421,6 +11330,8 @@
         },
         "score": 4,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10441,10 +11352,11 @@
         "ma60": 5374,
         "ma120": 5920,
         "ma200": 8932,
+        "ma_gap_pct": 13.25,
         "dd_20d": -2.73,
         "swing_low": 4850,
         "stop_dist_pct": 14.91,
-        "vol_ratio": 3.07,
+        "vol_ratio": 3.11,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -10454,6 +11366,8 @@
         },
         "score": 4,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10474,6 +11388,7 @@
         "ma60": 186263,
         "ma120": 180891,
         "ma200": 316474,
+        "ma_gap_pct": 8.2,
         "dd_20d": -2.68,
         "swing_low": 180100,
         "stop_dist_pct": 9.95,
@@ -10487,6 +11402,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10507,6 +11424,7 @@
         "ma60": 355733,
         "ma120": 411533,
         "ma200": 446410,
+        "ma_gap_pct": 14.31,
         "dd_20d": -2.37,
         "swing_low": 328000,
         "stop_dist_pct": 20.39,
@@ -10520,6 +11438,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10540,6 +11460,7 @@
         "ma60": 350783,
         "ma120": 349142,
         "ma200": 373902,
+        "ma_gap_pct": 7.99,
         "dd_20d": -3.29,
         "swing_low": 293500,
         "stop_dist_pct": 16.74,
@@ -10553,6 +11474,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10573,10 +11496,11 @@
         "ma60": 43986,
         "ma120": 60284,
         "ma200": 93004,
+        "ma_gap_pct": 15.38,
         "dd_20d": -4.19,
         "swing_low": 41650,
         "stop_dist_pct": 20.82,
-        "vol_ratio": 1.37,
+        "vol_ratio": 1.64,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -10586,6 +11510,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10606,6 +11532,7 @@
         "ma60": 127183,
         "ma120": 125027,
         "ma200": 108022,
+        "ma_gap_pct": 1.39,
         "dd_20d": -6.21,
         "swing_low": 125200,
         "stop_dist_pct": 7.94,
@@ -10619,6 +11546,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10639,6 +11568,7 @@
         "ma60": 99647,
         "ma120": 103005,
         "ma200": 102213,
+        "ma_gap_pct": 3.79,
         "dd_20d": -8.35,
         "swing_low": 82800,
         "stop_dist_pct": 18.9,
@@ -10652,6 +11582,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10672,6 +11604,7 @@
         "ma60": 62488,
         "ma120": 64478,
         "ma200": 75346,
+        "ma_gap_pct": 4.72,
         "dd_20d": -11.46,
         "swing_low": 58100,
         "stop_dist_pct": 7.19,
@@ -10685,6 +11618,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10705,6 +11640,7 @@
         "ma60": 2068033,
         "ma120": 2452475,
         "ma200": 2780805,
+        "ma_gap_pct": 8.42,
         "dd_20d": -12.3,
         "swing_low": 2085000,
         "stop_dist_pct": 4.75,
@@ -10718,6 +11654,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10738,6 +11676,7 @@
         "ma60": 39334,
         "ma120": 47403,
         "ma200": 60394,
+        "ma_gap_pct": 7.89,
         "dd_20d": -5.54,
         "swing_low": 37000,
         "stop_dist_pct": 7.73,
@@ -10751,6 +11690,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10771,10 +11712,11 @@
         "ma60": 10326,
         "ma120": 11555,
         "ma200": 17172,
+        "ma_gap_pct": 11.51,
         "dd_20d": -3.85,
         "swing_low": 10250,
         "stop_dist_pct": 6.65,
-        "vol_ratio": 0.3,
+        "vol_ratio": 0.31,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -10784,6 +11726,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10804,6 +11748,7 @@
         "ma60": 221578,
         "ma120": 267039,
         "ma200": 307882,
+        "ma_gap_pct": 8.58,
         "dd_20d": -8.64,
         "swing_low": 153600,
         "stop_dist_pct": 30.81,
@@ -10817,6 +11762,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10837,10 +11784,11 @@
         "ma60": 97528,
         "ma120": 104926,
         "ma200": 141505,
+        "ma_gap_pct": 7.03,
         "dd_20d": -3.22,
         "swing_low": 85000,
         "stop_dist_pct": 14.31,
-        "vol_ratio": 1.05,
+        "vol_ratio": 1.26,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -10850,6 +11798,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10870,6 +11820,7 @@
         "ma60": 24449,
         "ma120": 24180,
         "ma200": 28669,
+        "ma_gap_pct": 11.42,
         "dd_20d": -5.04,
         "swing_low": 22400,
         "stop_dist_pct": 8.57,
@@ -10883,6 +11834,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10903,10 +11856,11 @@
         "ma60": 82415,
         "ma120": 94828,
         "ma200": 113364,
+        "ma_gap_pct": 2.79,
         "dd_20d": -6.57,
         "swing_low": 78800,
         "stop_dist_pct": 6.08,
-        "vol_ratio": 1.38,
+        "vol_ratio": 1.48,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -10916,6 +11870,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10936,6 +11892,7 @@
         "ma60": 31848,
         "ma120": 32130,
         "ma200": 34316,
+        "ma_gap_pct": 3.09,
         "dd_20d": -1.99,
         "swing_low": 30150,
         "stop_dist_pct": 5.78,
@@ -10949,6 +11906,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -10969,10 +11928,11 @@
         "ma60": 10417,
         "ma120": 11869,
         "ma200": 14124,
+        "ma_gap_pct": 10.79,
         "dd_20d": -2.74,
         "swing_low": 9620,
         "stop_dist_pct": 9.67,
-        "vol_ratio": 4.96,
+        "vol_ratio": 4.98,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -10982,6 +11942,8 @@
         },
         "score": 3,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -11002,6 +11964,7 @@
         "ma60": 64589,
         "ma120": 67572,
         "ma200": 88170,
+        "ma_gap_pct": 9.74,
         "dd_20d": -5.5,
         "swing_low": 60900,
         "stop_dist_pct": 9.1,
@@ -11015,6 +11978,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -11035,6 +12000,7 @@
         "ma60": 46494,
         "ma120": 50316,
         "ma200": 55734,
+        "ma_gap_pct": 14.72,
         "dd_20d": -6.7,
         "swing_low": 39800,
         "stop_dist_pct": 20.56,
@@ -11048,6 +12014,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -11068,6 +12036,7 @@
         "ma60": 42530,
         "ma120": 45128,
         "ma200": 57436,
+        "ma_gap_pct": 13.77,
         "dd_20d": -6.47,
         "swing_low": 40600,
         "stop_dist_pct": 12.22,
@@ -11081,6 +12050,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -11101,10 +12072,11 @@
         "ma60": 7662,
         "ma120": 8654,
         "ma200": 11675,
+        "ma_gap_pct": 23.03,
         "dd_20d": -6.64,
         "swing_low": 6370,
         "stop_dist_pct": 25.76,
-        "vol_ratio": 0.6,
+        "vol_ratio": 0.61,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -11114,6 +12086,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -11134,6 +12108,7 @@
         "ma60": 60522,
         "ma120": 63502,
         "ma200": 62303,
+        "ma_gap_pct": 5.92,
         "dd_20d": -2.14,
         "swing_low": 55100,
         "stop_dist_pct": 13.91,
@@ -11147,6 +12122,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -11167,6 +12144,7 @@
         "ma60": 222225,
         "ma120": 257875,
         "ma200": 319525,
+        "ma_gap_pct": 4.65,
         "dd_20d": -9.9,
         "swing_low": 218500,
         "stop_dist_pct": 7.61,
@@ -11180,6 +12158,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -11200,6 +12180,7 @@
         "ma60": 498484,
         "ma120": 636368,
         "ma200": 801084,
+        "ma_gap_pct": 11.91,
         "dd_20d": -11.31,
         "swing_low": 491500,
         "stop_dist_pct": 10.47,
@@ -11213,6 +12194,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -11233,6 +12216,7 @@
         "ma60": 38518,
         "ma120": 43611,
         "ma200": 48386,
+        "ma_gap_pct": 8.22,
         "dd_20d": -5.23,
         "swing_low": 36750,
         "stop_dist_pct": 9.93,
@@ -11246,6 +12230,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -11266,10 +12252,11 @@
         "ma60": 25553,
         "ma120": 23868,
         "ma200": 28957,
+        "ma_gap_pct": 7.39,
         "dd_20d": -4.95,
         "swing_low": 24200,
         "stop_dist_pct": 10.04,
-        "vol_ratio": 1.26,
+        "vol_ratio": 1.27,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -11279,6 +12266,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -11299,10 +12288,11 @@
         "ma60": 66213,
         "ma120": 85609,
         "ma200": 121636,
+        "ma_gap_pct": 4.96,
         "dd_20d": -8.81,
         "swing_low": 58600,
         "stop_dist_pct": 12.93,
-        "vol_ratio": 1.28,
+        "vol_ratio": 1.49,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
@@ -11312,6 +12302,8 @@
         },
         "score": 2,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       },
@@ -11332,10 +12324,11 @@
         "ma60": 39642,
         "ma120": 50418,
         "ma200": 62353,
+        "ma_gap_pct": 5.49,
         "dd_20d": -15.28,
         "swing_low": 29450,
         "stop_dist_pct": 25.73,
-        "vol_ratio": 1.12,
+        "vol_ratio": 1.13,
         "checks": {
           "c1_trend": false,
           "c2_rs": false,
@@ -11345,6 +12338,8 @@
         },
         "score": 1,
         "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
         "breakdown_reasons": [],
         "last_date": "2026-12-18"
       }
