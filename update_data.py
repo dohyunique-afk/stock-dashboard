@@ -277,7 +277,7 @@ KR_STOCKS = [
     {"ticker": "028260.KS", "name": "삼성물산", "sector": "전력·원전"},
     {"ticker": "375500.KS", "name": "DL이앤씨", "sector": "전력·원전"},
 
-    # 보안·광통신·SW (19) - 더존비즈온(2026.7 상폐) 제외
+    # 보안·광통신·SW (19)
     {"ticker": "053800.KQ", "name": "안랩", "sector": "보안·광통신"},
     {"ticker": "170790.KQ", "name": "파이오링크", "sector": "보안·광통신"},
     {"ticker": "263860.KQ", "name": "지니언스", "sector": "보안·광통신"},
@@ -298,7 +298,7 @@ KR_STOCKS = [
     {"ticker": "073490.KQ", "name": "이노와이어리스", "sector": "보안·광통신"},
     {"ticker": "321370.KQ", "name": "센서뷰", "sector": "보안·광통신"},
 
-    # 바이오·미용의료 (19) - 비올(2025.11 상폐) 제외
+    # 바이오·미용의료 (19)
     {"ticker": "207940.KS", "name": "삼성바이오로직스", "sector": "바이오·미용"},
     {"ticker": "196170.KQ", "name": "알테오젠", "sector": "바이오·미용"},
     {"ticker": "000250.KQ", "name": "삼천당제약", "sector": "바이오·미용"},
@@ -319,7 +319,7 @@ KR_STOCKS = [
     {"ticker": "237690.KQ", "name": "에스티팜", "sector": "바이오·미용"},
     {"ticker": "326030.KS", "name": "SK바이오팜", "sector": "바이오·미용"},
 
-    # 조선 (15) - HD현대미포(HD현대중공업 합병) 제외
+    # 조선 (15)
     {"ticker": "329180.KS", "name": "HD현대중공업", "sector": "조선"},
     {"ticker": "010140.KS", "name": "삼성중공업", "sector": "조선"},
     {"ticker": "009540.KS", "name": "HD한국조선해양", "sector": "조선"},
@@ -416,7 +416,6 @@ def safe_float(val, default=0.0):
 
 
 def download_in_chunks(tickers, chunk_size=45):
-    """300+ 종목을 안정적으로 수집하기 위한 분할 다운로드"""
     unique = list(dict.fromkeys(tickers))
     data_map = {}
     for i in range(0, len(unique), chunk_size):
@@ -464,7 +463,6 @@ def pct_return(series, days):
 
 
 def find_swing_low(lows, lookback=45):
-    """최근 lookback 거래일(최근 3일 제외) 내 가장 최근의 프랙탈 바닥(Swing Low)"""
     if len(lows) < 15:
         return safe_float(lows.min())
     start_idx = max(0, len(lows) - lookback)
@@ -549,6 +547,7 @@ def analyze_stock(item, df, bench_1m, bench_3m, market):
     if market == "US":
         swing_low = find_swing_low(low, lookback=45)
         stop_dist_pct = ((curr - swing_low) / curr) * 100.0 if curr > 0 else 0.0
+        ma_gap_pct = ((curr / ma50) - 1.0) * 100.0 if ma50 > 0 else 0.0
 
         c1_trend = bool(curr > ma50 and ma50 > ma200 and ma200_rising)
         c2_rs = bool((ret_1m > bench_1m) or (ret_3m > bench_3m))
@@ -560,17 +559,28 @@ def analyze_stock(item, df, bench_1m, bench_3m, market):
             and (curr_vol > max(vol_prev5d * 1.20, prev_vol * 1.05))
         )
 
+        # 언더컷(회복 임박) 예외 규칙: 50일선 아래 -2.0% 이내 + 장기정배열/저점/강세 유지 + 수축 or 반등
+        is_undercut = bool(
+            (-2.0 <= ma_gap_pct < 0.0)
+            and (ma50 > ma200 and ma200_rising)
+            and c4_low_hold
+            and c2_rs
+            and (c3_vol_dry or c5_rebound)
+        )
+        undercut_label = f"50일선 {ma_gap_pct:.1f}% 언더컷" if is_undercut else ""
+
         near_ma = (abs((curr / ma20) - 1.0) <= 0.04) or (abs((curr / ma50) - 1.0) <= 0.05)
         in_pullback_zone = (-15.0 <= dd_20d <= -2.5) or near_ma
 
         breakdown_reasons = []
-        if curr < ma50:
-            breakdown_reasons.append("50일선 이탈")
+        if curr < ma50 and not is_undercut:
+            breakdown_reasons.append(f"50일선 이탈 ({ma_gap_pct:.1f}%)")
         if not c4_low_hold:
             breakdown_reasons.append("직전 저점 이탈")
     else:
         swing_low = find_swing_low(low, lookback=25)
         stop_dist_pct = ((curr - swing_low) / curr) * 100.0 if curr > 0 else 0.0
+        ma_gap_pct = ((curr / ma20) - 1.0) * 100.0 if ma20 > 0 else 0.0
 
         c1_trend = bool(curr > ma20 and ma20 > ma60 and ma60_rising)
         c2_rs = bool((ret_1m > bench_1m) or (ret_3m > bench_3m))
@@ -582,14 +592,24 @@ def analyze_stock(item, df, bench_1m, bench_3m, market):
             and (curr_vol > max(vol_prev5d * 1.25, prev_vol * 1.10))
         )
 
+        # 언더컷(회복 임박) 예외 규칙: 20일선 아래 -2.0% 이내 + 60일선 정배열/저점/강세 유지 + 수축 or 반등
+        is_undercut = bool(
+            (-2.0 <= ma_gap_pct < 0.0)
+            and (curr > ma60 and ma20 > ma60 and ma60_rising)
+            and c4_low_hold
+            and c2_rs
+            and (c3_vol_dry or c5_rebound)
+        )
+        undercut_label = f"20일선 {ma_gap_pct:.1f}% 언더컷" if is_undercut else ""
+
         near_ma = (abs((curr / ma20) - 1.0) <= 0.045) or (abs((curr / ma60) - 1.0) <= 0.05)
         in_pullback_zone = (-18.0 <= dd_20d <= -2.5) or near_ma
 
         breakdown_reasons = []
         if curr < ma60:
             breakdown_reasons.append("60일선 붕괴")
-        elif curr < ma20:
-            breakdown_reasons.append("20일선 이탈")
+        elif curr < ma20 and not is_undercut:
+            breakdown_reasons.append(f"20일선 이탈 ({ma_gap_pct:.1f}%)")
         if not c4_low_hold:
             breakdown_reasons.append("직전 저점 이탈")
 
@@ -604,6 +624,8 @@ def analyze_stock(item, df, bench_1m, bench_3m, market):
 
     if breakdown_reasons:
         stage = "breakdown"
+    elif is_undercut:
+        stage = "undercut"
     elif c1_trend and c2_rs and c4_low_hold and c5_rebound and (dd_20d <= -1.0 or c3_vol_dry):
         stage = "rebound"
     elif c1_trend and c2_rs and c4_low_hold and in_pullback_zone:
@@ -633,6 +655,7 @@ def analyze_stock(item, df, bench_1m, bench_3m, market):
         "ma60": fmt(ma60),
         "ma120": fmt(ma120),
         "ma200": fmt(ma200),
+        "ma_gap_pct": round(ma_gap_pct, 2),
         "dd_20d": round(dd_20d, 2),
         "swing_low": fmt(swing_low),
         "stop_dist_pct": round(stop_dist_pct, 2),
@@ -640,6 +663,8 @@ def analyze_stock(item, df, bench_1m, bench_3m, market):
         "checks": checks,
         "score": score,
         "stage": stage,
+        "is_undercut": is_undercut,
+        "undercut_label": undercut_label,
         "breakdown_reasons": breakdown_reasons,
         "last_date": last_date,
     }
@@ -690,7 +715,7 @@ def build_market_data(market, bench_tickers, sector_list, stock_list):
             b3m = main_bench["ret_3m"]
         stocks.append(analyze_stock(st, data_map[st["ticker"]], b1m, b3m, market))
 
-    stage_order = {"rebound": 0, "pullback": 1, "leader": 2, "breakdown": 3, "neutral": 4}
+    stage_order = {"rebound": 0, "undercut": 1, "pullback": 2, "leader": 3, "breakdown": 4, "neutral": 5}
     stocks.sort(key=lambda x: (stage_order.get(x["stage"], 9), -x["score"], -(x["rs_1m"] + x["rs_3m"])))
 
     return {
@@ -712,7 +737,7 @@ def main():
 
     output = {
         "updated_at": now_kst,
-        "version": "v3",
+        "version": "v3.1",
         "US": us_data,
         "KR": kr_data,
     }
