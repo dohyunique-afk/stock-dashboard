@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-  <title>되돌림 스윙 대시보드 | US · KR</title>
+  <title>되돌림 스윙 대시보드 v2 | US · KR</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body {
@@ -29,12 +29,12 @@
   <header class="sticky top-0 z-30 border-b border-[#2e2d29] bg-[#161614]/95 backdrop-blur">
     <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
       <div>
-        <h1 class="text-base sm:text-lg font-bold tracking-tight text-[#f3f1ea]">
-          되돌림 스윙 모니터
-        </h1>
+        <div class="flex items-center gap-1.5">
+          <h1 class="text-base sm:text-lg font-bold tracking-tight text-[#f3f1ea]">되돌림 스윙 모니터</h1>
+          <span class="text-[10px] px-1.5 py-0.5 rounded bg-[#35342d] text-amber-300 font-semibold">v2</span>
+        </div>
         <p id="updatedAt" class="text-[11px] text-[#9c998e]">데이터 불러오는 중...</p>
       </div>
-      <!-- 시장 전환 버튼 -->
       <div class="flex bg-[#21211e] p-1 rounded-xl border border-[#35342f] text-xs font-semibold">
         <button id="btnUS" onclick="switchMarket('US')" class="px-3 py-1.5 rounded-lg transition">🇺🇸 미국</button>
         <button id="btnKR" onclick="switchMarket('KR')" class="px-3 py-1.5 rounded-lg transition">🇰🇷 한국</button>
@@ -43,7 +43,10 @@
     </div>
   </header>
 
-  <main class="max-w-5xl mx-auto px-4 pt-4 space-y-5">
+  <main class="max-w-5xl mx-auto px-4 pt-4 space-y-4">
+
+    <!-- 시장별 적용 기준 안내 배너 -->
+    <div id="ruleBanner" class="rounded-xl bg-[#1e1e1b] border border-[#33322d] px-3.5 py-2.5 text-xs text-[#b5b2a6] flex flex-wrap items-center justify-between gap-2"></div>
 
     <!-- 벤치마크 요약 -->
     <section id="benchBar" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></section>
@@ -62,7 +65,7 @@
       <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1 text-xs font-semibold" id="stageTabs"></div>
 
       <!-- 검색창 -->
-      <input id="searchInput" type="text" placeholder="종목명 또는 티커 검색 (예: 엔비디아, 레인보우, AVGO)..."
+      <input id="searchInput" type="text" placeholder="종목명, 티커, 섹터 검색 (예: 엔비디아, 로보티즈, 방산, 전력)..."
         oninput="renderStocks()"
         class="w-full px-3.5 py-2.5 rounded-xl bg-[#21211e] border border-[#35342f] text-sm text-[#f3f1ea] placeholder-[#7d7a70] focus:outline-none focus:border-[#6e6b60]" />
 
@@ -71,7 +74,7 @@
     </section>
   </main>
 
-  <!-- 종목 상세 체크리스트 모달 (아까 올려주신 UI 그대로!) -->
+  <!-- 종목 상세 체크리스트 모달 -->
   <div id="modalBackdrop" onclick="closeModal(event)" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4">
     <div id="modalContent" class="w-full sm:max-w-lg rounded-t-2xl sm:rounded-2xl bg-[#242420] border border-[#3d3c36] p-5 space-y-4 max-h-[90vh] overflow-y-auto">
     </div>
@@ -85,11 +88,11 @@
     let holdings = JSON.parse(localStorage.getItem('my_swing_holdings') || '[]');
 
     const STAGE_META = {
-      ALL: { label: '전체', color: 'text-[#e8e6df]' },
-      rebound: { label: '🚀 반등 신호', color: 'text-emerald-400' },
-      pullback: { label: '🎯 눌림목 진행', color: 'text-amber-400' },
-      leader: { label: '👑 개별 주도주', color: 'text-sky-400' },
-      breakdown: { label: '⚠️ 추세 이탈', color: 'text-rose-400' },
+      ALL: { label: '전체' },
+      rebound: { label: '🚀 반등 신호' },
+      pullback: { label: '🎯 눌림목 진행' },
+      leader: { label: '👑 개별 주도주' },
+      breakdown: { label: '⚠️ 추세 이탈' },
     };
 
     function fmtPrice(val, market) {
@@ -115,7 +118,6 @@
       }
       localStorage.setItem('my_swing_holdings', JSON.stringify(holdings));
       renderAll();
-      // 모달이 열려있으면 갱신
       const modal = document.getElementById('modalBackdrop');
       if (!modal.classList.contains('hidden')) {
         const st = getAllStocks().find(x => x.ticker === ticker);
@@ -158,12 +160,27 @@
     function renderHeaderButtons() {
       ['US', 'KR', 'HOLD'].forEach(m => {
         const btn = document.getElementById('btn' + m);
-        if (currentMarket === m) {
-          btn.className = 'px-3 py-1.5 rounded-lg transition bg-[#3b3a34] text-white shadow';
-        } else {
-          btn.className = 'px-3 py-1.5 rounded-lg transition text-[#9c998e] hover:text-white';
-        }
+        btn.className = (currentMarket === m)
+          ? 'px-3 py-1.5 rounded-lg transition bg-[#3b3a34] text-white shadow'
+          : 'px-3 py-1.5 rounded-lg transition text-[#9c998e] hover:text-white';
       });
+    }
+
+    function renderRuleBanner() {
+      const el = document.getElementById('ruleBanner');
+      if (currentMarket === 'US') {
+        el.innerHTML = `
+          <span>🇺🇸 <b class="text-[#f3f1ea]">미국 표준 기준:</b> 주가 &gt; 50일선 &gt; 200일선(우상향) · SPY 대비 1M/3M 강세 · 거래량 90%↓ 수축 · 반등 1.2배↑</span>
+          <span class="text-[11px] text-emerald-400 font-semibold">손절 기준: 50일선 / 45일 저점 (-8% 이내)</span>`;
+      } else if (currentMarket === 'KR') {
+        el.innerHTML = `
+          <span>🇰🇷 <b class="text-[#f3f1ea]">한국 순환매 기준:</b> 주가 &gt; 20일선 &gt; 60일선(우상향) · 지수 대비 1M/3M 강세 · 거래량 85%↓ 수축 · 반등 1.25배↑</span>
+          <span class="text-[11px] text-amber-400 font-semibold">손절 기준: 20일선 / 25일 저점 (-8~10% 이내)</span>`;
+      } else {
+        el.innerHTML = `
+          <span>⭐ <b class="text-[#f3f1ea]">내 보유·관심 종목 모니터:</b> 미국(50·200일선)과 한국(20·60일선) 각 시장 전용 기준이 자동 적용됩니다.</span>
+          <span class="text-[11px] text-[#9c998e]">🔒 내 기기 전용 저장</span>`;
+      }
     }
 
     function renderBenchmarks() {
@@ -175,10 +192,9 @@
         bar.innerHTML = `
           <div class="card rounded-xl p-3 col-span-2 sm:col-span-4 flex items-center justify-between">
             <div>
-              <div class="text-xs text-[#9c998e]">내 브라우저 전용 보유·관심 종목</div>
-              <div class="text-sm font-bold mt-0.5">총 ${list.length}종목 추적 중 (추세 이탈 경보 ${warns}개 · 반등 신호 ${rebounds}개)</div>
+              <div class="text-xs text-[#9c998e]">보유·관심 종목 실시간 점검</div>
+              <div class="text-sm font-bold mt-0.5">총 ${list.length}종목 추적 중 · <span class="text-rose-400">추세 이탈 ${warns}개</span> · <span class="text-emerald-400">반등 신호 ${rebounds}개</span></div>
             </div>
-            <span class="text-xs text-[#9c998e]">🔒 내 기기 전용 저장</span>
           </div>`;
         return;
       }
@@ -186,10 +202,10 @@
       const b = GLOBAL_DATA[currentMarket].benchmarks;
       const cards = [];
       if (currentMarket === 'US') {
-        cards.push({ title: 'S&P 500 (SPY)', ...b.main, isUS: true });
+        cards.push({ title: 'S&P 500 (SPY)', ...b.main });
       } else {
-        cards.push({ title: '코스피 (KOSPI)', ...b.main, isUS: false });
-        if (b.sub) cards.push({ title: '코스닥 (KOSDAQ)', ...b.sub, isUS: false });
+        cards.push({ title: '코스피 (KOSPI)', ...b.main });
+        if (b.sub) cards.push({ title: '코스닥 (KOSDAQ)', ...b.sub });
       }
       const list = getActiveStocks();
       const rbCount = list.filter(s => s.stage === 'rebound').length;
@@ -204,19 +220,19 @@
             <span>${Number(c.price).toLocaleString()}</span>
             <span class="text-xs ${pctColor(c.ret_1d)}">${fmtPct(c.ret_1d)}</span>
           </div>
-          <div class="text-[11px] text-[#9c998e] mt-0.5">1개월 ${fmtPct(c.ret_1m)} · 3개월 ${fmtPct(c.ret_3m)}</div>
+          <div class="text-[11px] text-[#9c998e] mt-0.5">1M ${fmtPct(c.ret_1m)} · 3M ${fmtPct(c.ret_3m)}</div>
         </div>
       `).join('');
 
       html += `
         <div class="card rounded-xl p-3 cursor-pointer card-hover" onclick="selectStage('rebound')">
           <div class="text-[11px] text-[#9c998e]">오늘 반등 신호</div>
-          <div class="text-xl font-bold text-emerald-400 mt-1">${rbCount} <span class="text-xs font-normal text-[#9c998e]">종목</span></div>
+          <div class="text-xl font-bold text-emerald-400 mt-1">${rbCount} <span class="text-xs font-normal text-[#9c998e]">/ ${list.length}</span></div>
           <div class="text-[11px] text-[#9c998e]">눌림 후 거래량 동반 반등</div>
         </div>
         <div class="card rounded-xl p-3 cursor-pointer card-hover" onclick="selectStage('pullback')">
           <div class="text-[11px] text-[#9c998e]">눌림목 대기군</div>
-          <div class="text-xl font-bold text-amber-400 mt-1">${pbCount} <span class="text-xs font-normal text-[#9c998e]">종목</span></div>
+          <div class="text-xl font-bold text-amber-400 mt-1">${pbCount} <span class="text-xs font-normal text-[#9c998e]">/ ${list.length}</span></div>
           <div class="text-[11px] text-[#9c998e]">정배열 주도주 조정 중</div>
         </div>
       `;
@@ -230,18 +246,18 @@
         return;
       }
       secWrap.classList.remove('hidden');
-      const clearBtn = document.getElementById('clearSectorBtn');
-      clearBtn.classList.toggle('hidden', currentSector === 'ALL');
+      document.getElementById('clearSectorBtn').classList.toggle('hidden', currentSector === 'ALL');
 
       const sectors = GLOBAL_DATA[currentMarket].sectors;
       document.getElementById('sectorList').innerHTML = sectors.map((s, idx) => {
         const active = currentSector === s.name;
+        const ok = (s.above_trend !== undefined) ? s.above_trend : s.above_ma50;
         return `
           <button onclick="selectSector('${s.name}')"
             class="shrink-0 text-left px-3.5 py-2.5 rounded-xl border transition min-w-[132px] ${active ? 'bg-[#35342c] border-amber-400/70' : 'card card-hover'}">
             <div class="flex items-center justify-between gap-2">
               <span class="text-xs font-bold text-[#f3f1ea]">${idx + 1}. ${s.name}</span>
-              <span class="text-[10px] px-1.5 py-0.5 rounded ${s.above_ma50 ? 'bg-emerald-500/15 text-emerald-300' : 'bg-rose-500/15 text-rose-300'}">${s.above_ma50 ? '강세' : '약세'}</span>
+              <span class="text-[10px] px-1.5 py-0.5 rounded ${ok ? 'bg-emerald-500/15 text-emerald-300' : 'bg-rose-500/15 text-rose-300'}">${ok ? '강세' : '약세'}</span>
             </div>
             <div class="text-xs font-semibold mt-1 ${pctColor(s.rs_score)}">RS ${fmtPct(s.rs_score)}</div>
             <div class="text-[10px] text-[#9c998e] mt-0.5">1M ${fmtPct(s.ret_1m)} · 3M ${fmtPct(s.ret_3m)}</div>
@@ -289,7 +305,7 @@
       const grid = document.getElementById('stockGrid');
       if (!list.length) {
         grid.innerHTML = `<div class="col-span-full card rounded-2xl p-8 text-center text-sm text-[#9c998e]">
-          ${currentMarket === 'HOLD' ? '아직 등록한 보유·관심 종목이 없습니다. 미국/한국 탭에서 종목의 ⭐ 버튼을 눌러 추가해 보세요!' : '해당 조건에 맞는 종목이 없습니다.'}
+          ${currentMarket === 'HOLD' ? '아직 등록한 보유·관심 종목이 없습니다. 미국/한국 탭에서 종목의 ☆ 버튼을 눌러 추가해 보세요!' : '해당 조건에 맞는 종목이 없습니다.'}
         </div>`;
         return;
       }
@@ -324,8 +340,8 @@
 
             <div>
               <div class="flex justify-between text-[11px] mb-1">
-                <span class="text-[#9c998e]">체크리스트 충족</span>
-                <span class="font-semibold text-[#e8e6df]">${s.score}/5 충족 · 손절폭 -${Math.max(0, s.stop_dist_pct).toFixed(1)}%</span>
+                <span class="text-[#9c998e]">체크리스트 (${s.market === 'US' ? '50·200' : '20·60'})</span>
+                <span class="font-semibold text-[#e8e6df]">${s.score}/5 충족 · 손절 -${Math.max(0, s.stop_dist_pct).toFixed(1)}%</span>
               </div>
               <div class="w-full h-1.5 bg-[#35342f] rounded-full overflow-hidden">
                 <div class="h-full ${barColor} rounded-full" style="width:${barPct}%"></div>
@@ -343,17 +359,30 @@
 
     function openModal(s) {
       const isHeld = holdings.includes(s.ticker);
-      const benchName = s.market === 'US' ? 'S&P 500' : (s.ticker.endsWith('.KQ') ? '코스닥' : '코스피');
-      const items = [
-        { ok: s.checks.c1_trend, text: `주가 > 50일선 > 200일선`, sub: `50일선 ${fmtPrice(s.ma50, s.market)} · 200일선 ${fmtPrice(s.ma200, s.market)}` },
-        { ok: s.checks.c2_rs, text: `최근 1개월 수익률이 ${benchName}보다 높음`, sub: `종목 ${fmtPct(s.ret_1m)} (지수 대비 ${fmtPct(s.rs_1m)} / 3M ${fmtPct(s.rs_3m)})` },
-        { ok: s.checks.c3_vol_dry, text: `조정 과정에서 거래량 감소`, sub: `최근 눌림 구간 거래량 수축 여부` },
-        { ok: s.checks.c4_low_hold, text: `직전 주요 저점이 무너지지 않음`, sub: `직전 주요 저점(손절 기준): ${fmtPrice(s.swing_low, s.market)}` },
-        { ok: s.checks.c5_rebound, text: `반등 시 가격 상승과 거래량 증가 확인`, sub: `당일 등락 ${fmtPct(s.ret_1d)} · 5일 평균 대비 거래량 ${s.vol_ratio}배` },
+      const isUS = s.market === 'US';
+      const benchName = isUS ? 'S&P 500' : (s.ticker.endsWith('.KQ') ? '코스닥' : '코스피');
+
+      const items = isUS ? [
+        { ok: s.checks.c1_trend, text: `주가 > 50일선 > 200일선 (200일선 우상향)`, sub: `50일선 ${fmtPrice(s.ma50, 'US')} · 200일선 ${fmtPrice(s.ma200, 'US')}` },
+        { ok: s.checks.c2_rs, text: `최근 1개월 또는 3개월 수익률이 ${benchName}보다 높음`, sub: `1M ${fmtPct(s.ret_1m)} (대비 ${fmtPct(s.rs_1m)}) · 3M ${fmtPct(s.ret_3m)} (대비 ${fmtPct(s.rs_3m)})` },
+        { ok: s.checks.c3_vol_dry, text: `조정 과정에서 거래량 감소 (20일 평균의 90% 미만)`, sub: `눌림 기간 매도세 소진 여부 확인` },
+        { ok: s.checks.c4_low_hold, text: `직전 주요 저점(45일 스윙 바닥) 지지`, sub: `직전 바닥(손절선): ${fmtPrice(s.swing_low, 'US')}` },
+        { ok: s.checks.c5_rebound, text: `반등 시 양봉 상승 + 거래량 1.2배 이상 증가`, sub: `당일 ${fmtPct(s.ret_1d)} · 5일 평균 대비 거래량 ${s.vol_ratio}배` },
+      ] : [
+        { ok: s.checks.c1_trend, text: `주가 > 20일선 > 60일선 (60일선 우상향)`, sub: `20일선 ${fmtPrice(s.ma20, 'KR')} · 60일선 ${fmtPrice(s.ma60 || s.ma50, 'KR')} · 120일선 ${fmtPrice(s.ma120 || s.ma200, 'KR')}` },
+        { ok: s.checks.c2_rs, text: `최근 1개월 또는 3개월 수익률이 ${benchName}보다 높음`, sub: `1M ${fmtPct(s.ret_1m)} (대비 ${fmtPct(s.rs_1m)}) · 3M ${fmtPct(s.ret_3m)} (대비 ${fmtPct(s.rs_3m)})` },
+        { ok: s.checks.c3_vol_dry, text: `조정 과정에서 거래량 감소 (20일 평균의 85% 미만)`, sub: `한국장 눌림 구간 거래량 수축 확인` },
+        { ok: s.checks.c4_low_hold, text: `직전 주요 저점(25일 스윙 바닥) 지지`, sub: `직전 바닥(손절선): ${fmtPrice(s.swing_low, 'KR')}` },
+        { ok: s.checks.c5_rebound, text: `반등 시 양봉 상승 + 거래량 1.25배 이상 증가`, sub: `당일 ${fmtPct(s.ret_1d)} · 5일 평균 대비 거래량 ${s.vol_ratio}배` },
       ];
 
+      const maxRisk = isUS ? 8.0 : 10.0;
       const riskOk = s.stop_dist_pct > 0 && s.stop_dist_pct <= 8.0;
-      const chartUrl = s.market === 'US'
+      const riskMid = !isUS && s.stop_dist_pct > 8.0 && s.stop_dist_pct <= 10.0;
+      const riskLabel = riskOk ? '손익비 양호 (8% 이내)' : (riskMid ? '허용 범위 (8~10%)' : `손절폭 주의 (${maxRisk}% 초과)`);
+      const riskClass = riskOk ? 'bg-emerald-500/15 text-emerald-300' : (riskMid ? 'bg-amber-500/15 text-amber-300' : 'bg-rose-500/15 text-rose-300');
+
+      const chartUrl = isUS
         ? `https://kr.tradingview.com/chart/?symbol=${s.ticker}`
         : `https://finance.naver.com/item/main.naver?code=${s.code}`;
       const tvKrUrl = `https://kr.tradingview.com/chart/?symbol=KRX:${s.code}`;
@@ -368,7 +397,7 @@
             <div class="flex items-baseline gap-2 mt-1">
               <span class="text-xl font-bold">${fmtPrice(s.price, s.market)}</span>
               <span class="text-sm font-semibold ${pctColor(s.ret_1d)}">${fmtPct(s.ret_1d)}</span>
-              <span class="text-[11px] text-[#8d8a7f]">(${s.last_date} 마감)</span>
+              <span class="text-[11px] text-[#8d8a7f]">(${s.last_date})</span>
             </div>
           </div>
           <div class="flex items-center gap-2">
@@ -380,10 +409,9 @@
           </div>
         </div>
 
-        <!-- 아까 올려주신 체크리스트 카드 재현 -->
         <div class="rounded-2xl bg-[#2b2a26] border border-[#42403a] p-4 space-y-3">
           <div class="flex items-center justify-between">
-            <span class="text-sm font-bold text-[#f3f1ea]">눌림목 진입 체크리스트</span>
+            <span class="text-sm font-bold text-[#f3f1ea]">${isUS ? '🇺🇸 미국' : '🇰🇷 한국'} 눌림목 진입 체크리스트</span>
             <span class="text-xs font-semibold ${s.score >= 4 ? 'text-emerald-400' : 'text-[#b5b2a6]'}">${s.score}/5 충족</span>
           </div>
           <div class="w-full h-1.5 bg-[#3d3c36] rounded-full overflow-hidden">
@@ -411,26 +439,24 @@
           </div>
         </div>
 
-        <!-- 6번째 보너스: 손익비(손절폭) 카드 -->
-        <div class="rounded-xl bg-[#1d1d1a] border border-[#35342f] p-3.5 flex items-center justify-between">
+        <div class="rounded-xl bg-[#1d1d1a] border border-[#35342f] p-3.5 flex items-center justify-between gap-2">
           <div>
             <div class="text-xs text-[#9c998e]">자동 계산 손절 라인 (직전 주요 저점)</div>
             <div class="text-sm font-bold mt-0.5">${fmtPrice(s.swing_low, s.market)} <span class="text-xs font-normal text-[#9c998e]">(현재가 대비 -${Math.max(0, s.stop_dist_pct).toFixed(2)}%)</span></div>
           </div>
-          <span class="text-xs font-semibold px-2.5 py-1 rounded-lg ${riskOk ? 'bg-emerald-500/15 text-emerald-300' : 'bg-rose-500/15 text-rose-300'}">
-            ${riskOk ? '손익비 양호 (8% 이내)' : '손절폭 주의'}
+          <span class="shrink-0 text-xs font-semibold px-2.5 py-1 rounded-lg ${riskClass}">
+            ${riskLabel}
           </span>
         </div>
 
-        <!-- 차트 바로가기 -->
         <div class="grid grid-cols-2 gap-2 pt-1">
-          <a href="${s.market === 'US' ? chartUrl : tvKrUrl}" target="_blank"
+          <a href="${isUS ? chartUrl : tvKrUrl}" target="_blank"
             class="text-center py-2.5 rounded-xl bg-[#35342d] hover:bg-[#44433b] text-xs font-semibold text-white transition">
             📈 트레이딩뷰 차트 보기
           </a>
           <a href="${chartUrl}" target="_blank"
             class="text-center py-2.5 rounded-xl bg-[#2c2b26] hover:bg-[#3a3932] border border-[#42403a] text-xs font-semibold text-[#e8e6df] transition">
-            ${s.market === 'US' ? '🔍 야후·차트 새창' : '🟢 네이버증권 보기'}
+            ${isUS ? '🔍 트레이딩뷰 새창' : '🟢 네이버증권 보기'}
           </a>
         </div>
       `;
@@ -445,6 +471,7 @@
 
     function renderAll() {
       renderHeaderButtons();
+      renderRuleBanner();
       renderBenchmarks();
       renderSectors();
       renderTabs();
@@ -459,12 +486,7 @@
         document.getElementById('updatedAt').textContent = '마지막 업데이트: ' + GLOBAL_DATA.updated_at;
         renderAll();
       } catch (err) {
-        document.getElementById('updatedAt').textContent = '아직 첫 데이터 수집 전입니다. GitHub Actions에서 Run workflow를 실행해 주세요!';
-        document.getElementById('stockGrid').innerHTML = `
-          <div class="col-span-full card rounded-2xl p-6 text-center text-sm text-[#9c998e] space-y-2">
-            <div class="text-base font-bold text-[#f3f1ea]">데이터 수집 대기 중</div>
-            <p>GitHub 저장소의 <b>Actions → Update Stock Dashboard → Run workflow</b>를 한 번 실행하시면 1~2분 뒤 자동으로 데이터가 채워집니다.</p>
-          </div>`;
+        document.getElementById('updatedAt').textContent = '데이터 로딩 실패 - GitHub Actions를 실행해 주세요.';
       }
     }
 
