@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 22:14 KST",
+  "updated_at": "2026-12-18 22:28 KST",
   "version": "v3.2",
   "US": {
     "benchmarks": {
@@ -3585,6 +3585,44 @@
         "undercut_label": "",
         "breakdown_reasons": [
           "50일선 이탈 (-4.2%)"
+        ],
+        "last_date": "2026-12-17"
+      },
+      {
+        "ticker": "ASML",
+        "code": "ASML",
+        "name": "ASML",
+        "sector": "AI·반도체",
+        "market": "US",
+        "price": 1396.2,
+        "ret_1d": 5.02,
+        "ret_1m": 0.95,
+        "ret_3m": -16.78,
+        "rs_1m": 2.77,
+        "rs_3m": -11.19,
+        "ma20": 1321.23,
+        "ma50": 1473.4,
+        "ma60": 1528.41,
+        "ma120": 1629.85,
+        "ma200": 1587.56,
+        "ma_gap_pct": -5.24,
+        "dd_20d": -3.29,
+        "swing_low": 1245.87,
+        "stop_dist_pct": 10.77,
+        "vol_ratio": 1.14,
+        "checks": {
+          "c1_trend": false,
+          "c2_rs": true,
+          "c3_vol_dry": false,
+          "c4_low_hold": true,
+          "c5_rebound": false
+        },
+        "score": 2,
+        "stage": "breakdown",
+        "is_undercut": false,
+        "undercut_label": "",
+        "breakdown_reasons": [
+          "50일선 이탈 (-5.2%)"
         ],
         "last_date": "2026-12-17"
       },
