@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 17:14 KST",
+  "updated_at": "2027-01-02 06:58 KST",
   "version": "v3.2",
   "US": {
     "benchmarks": {
@@ -6903,6 +6903,42 @@
         "swing_low": 787.05,
         "stop_dist_pct": 1.21,
         "vol_ratio": 1.01,
+        "checks": {
+          "c1_trend": false,
+          "c2_rs": true,
+          "c3_vol_dry": true,
+          "c4_low_hold": true,
+          "c5_rebound": false
+        },
+        "score": 3,
+        "stage": "neutral",
+        "is_undercut": false,
+        "undercut_label": "",
+        "breakdown_reasons": [],
+        "last_date": "2026-12-31"
+      },
+      {
+        "ticker": "WDC",
+        "code": "WDC",
+        "name": "웨스턴디지털",
+        "sector": "AI·반도체",
+        "market": "US",
+        "price": 346.05,
+        "ret_1d": -1.92,
+        "ret_1m": 2.67,
+        "ret_3m": -25.15,
+        "rs_1m": 4.47,
+        "rs_3m": -20.15,
+        "ma20": 336.42,
+        "ma50": 325.26,
+        "ma60": 333.23,
+        "ma120": 402.54,
+        "ma200": 429.02,
+        "ma_gap_pct": 6.39,
+        "dd_20d": -9.78,
+        "swing_low": 340.61,
+        "stop_dist_pct": 1.57,
+        "vol_ratio": 1.2,
         "checks": {
           "c1_trend": false,
           "c2_rs": true,
